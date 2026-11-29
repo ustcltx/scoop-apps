@@ -1,5 +1,5 @@
 {
-    "version": "0.8.139-22-g76f156ce1f",
+    "version": "0.8.139-27-g7632d78ea8",
     "description": "Original Xbox Emulator (development version)",
     "homepage": "https://xemu.app",
     "license": {
@@ -16,12 +16,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xemu-project/xemu/releases/download/pre-release/xemu-0.8.139-22-g76f156ce1f-windows-x86_64.zip",
-            "hash": "6ab1d5423ce26514488f89c69aaaa69b76199ff77604ac99fc2f2724b59c4426"
+            "url": "https://github.com/xemu-project/xemu/releases/download/pre-release/xemu-0.8.139-27-g7632d78ea8-windows-x86_64.zip",
+            "hash": "061260612e1a519772d9e255e38fce38b0a8b4617c9c0a6617dc9513c3733036"
         },
         "arm64": {
-            "url": "https://github.com/xemu-project/xemu/releases/download/pre-release/xemu-0.8.139-22-g76f156ce1f-windows-arm64.zip",
-            "hash": "ebf81d1c1a769d01a04256fd36fc500be4fb2c1fe51afe3c73d04ec3d0ba8f53"
+            "url": "https://github.com/xemu-project/xemu/releases/download/pre-release/xemu-0.8.139-27-g7632d78ea8-windows-arm64.zip",
+            "hash": "db99cf306c52fabea4a68bb62ac127f6a30f69ebdf35a0b73d2aeaf6832920ca"
         }
     },
     "pre_install": [

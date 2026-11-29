@@ -1,42 +1,53 @@
 {
-    "version": "3.19.0",
-    "description": "夸克网盘",
-    "homepage": "https://pan.quark.cn/",
-    "license": "Proprietary",
-    "url": "https://pdds.quark.cn/download/stfile/yy647988yyz4y282d/QuarkCloudDrive_v3.19.0_release_(Build2135883-20250328111434).exe",
-    "hash": "9aab6c9d22d5b555b5e2eb4c2516ba58c679a78c59d8b754e993605d7fd2f2eb",
-    "depends": "ar/innounpacker",
+    "version": "7.5.2.1067",
+    "description": "夸克浏览器学习、工作、生活的高效拍档",
+    "homepage": "https://www.quark.cn/",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://broccoli.uc.cn/apps/quark_icloud_pay/routes/service_help"
+    },
+    "url": "https://umcdn.quark.cn/download/37212/quarkpc/pcquark@homepage_oficial/QuarkPC_V7.5.2.1067_pc_pf30002_(zh-cn)_release_(Build3300784-1000-x64).exe",
+    "hash": "69430cd62fa5a57fa4483bf5dde1bf8f0a4d518a6f8ef484ecef8c360c2f291f",
+    "innosetup": true,
     "shortcuts": [
         [
-            "QuarkCloudDrive.exe",
-            "QuarkCloudDrive"
+            "quark.exe",
+            "夸克"
         ]
     ],
-    "pre_install": [
-        "Move-Item -Force -Path \"$dir\\$fname\" -Destination \"$dir\\Setup.exe\"",
-        "innounpack.exe -x -d\"$dir\" \"$dir\\Setup.exe\"",
-        "Move-Item -Force -Path \"$dir\\{code_GetDestDir}\\*\" -Destination \"$dir\"",
-        "Remove-Item -Force -Recurse -Path \"$dir\\{code_GetDestDir}\"",
-        "Remove-Item -Force -Recurse -Path \"$dir\\{app}\"",
-        "Remove-Item -Force -Recurse -Path \"$dir\\{autocf64}\"",
-        "Remove-Item -Force -Recurse -Path \"$dir\\{tmp}\"",
-        "Remove-Item -Force -Recurse -Path \"$dir\\{usercf}\"",
-        "Remove-Item -Force -Recurse -Path \"$dir\\Setup.exe\""
+    "installer": {
+        "script": [
+            "Move-Item -Path \"$dir\\{code_GetAppExeDestName}\" -Destination \"$dir\\quark.exe\" -Force",
+            "Move-Item -Path \"$dir\\{code_GetAppProxyExeDestName}\" -Destination \"$dir\\quark_proxy.exe\" -Force",
+            ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
+            "New-PersistDirectory \"$env:LOCALAPPDATA\\Quark\" \"$persist_dir\\LocalAppData\" -Migrate"
+        ]
+    },
+    "pre_uninstall": [
+        "$bucket = $install.bucket",
+        ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
+        "Stop-App"
     ],
     "uninstaller": {
         "script": [
-            "$runtimeCache = \"$env:APPDATA\\quark-cloud-drive\"",
-            "write-host \"$runtimeCache\"",
-            "Remove-Item $runtimeCache -Force -Recurse -ErrorAction SilentlyContinue"
+            "$bucket = $install.bucket",
+            ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
+            "Remove-Junction \"$env:LOCALAPPDATA\\Quark\""
         ]
     },
     "checkver": {
-        "url": "https://pan.quark.cn/api/client_version",
-        "jsonpath": "$.data.clouddrive_backup_packages[0].winInstallerUrl",
-        "re": "pdds.quark.cn/download/stfile/(?<release>\\w+)/QuarkCloudDrive_v(?<version>[\\d.]+)_release_\\(Build(?<build>\\d+)-(?<timestamp>\\d+)\\).exe",
-        "replace": "${version}"
+        "script": [
+            "$req = [System.Net.WebRequest]::Create('https://download.quark.cn/download/quarkpc?platform=pc&ch=pcquark@homepage_oficial')",
+            "$req.AllowAutoRedirect = $false",
+            "$req.UserAgent = Get-UserAgent",
+            "$resp = $req.GetResponse()",
+            "$loc = $resp.Headers['Location']",
+            "$resp.Close()",
+            "return $loc"
+        ],
+        "regex": "(?<url>https://[^\\s\"]+QuarkPC_V([\\d.]+)[^\\s\"]+\\.exe)"
     },
     "autoupdate": {
-        "url": "https://pdds.quark.cn/download/stfile/$matchRelease/QuarkCloudDrive_v$matchVersion_release_(Build$matchBuild-$matchTimestamp).exe"
+        "url": "$matchUrl"
     }
 }

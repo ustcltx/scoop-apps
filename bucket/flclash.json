@@ -1,64 +1,50 @@
 {
     "version": "0.9.5",
-    "description": "A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free.",
+    "description": "基于ClashMeta的多平台代理客户端，简单易用，开源无广告。",
     "homepage": "https://github.com/chen08209/FlClash",
-    "license": {
-        "identifier": "GPL-3.0 license",
-        "url": "https://github.com/chen08209/FlClash#GPL-3.0-1-ov-file"
-    },
+    "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chen08209/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-setup.exe",
-            "hash": "ca4b2f19edba609bf961d01db17661eae710ff5ffec4beaa8dc5e685a9622a63"
-        },
-        "arm64": {
-            "url": "https://github.com/chen08209/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-arm64-setup.exe",
-            "hash": "2c8bea498836fad4f5ad5472771bacac994f8065ddc901ee716c328bab5b6be9"
+            "url": "https://github.com/chen08209/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-portable.zip",
+            "hash": "22a8ea30a54240dd16722f2e3b02015e5758a0c5e200eb53632c468db88ab93c"
         }
     },
-    "innosetup": true,
-    "installer": {
-        "script": [
-            "# handle runtime cache",
-            "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name apps) scripts/AppsUtils.psm1)",
-            "Mount-ExternalRuntimeData -Source \"$persist_dir\\appdata\" -Target \"$env:APPDATA\\com.follow\"",
-            "Remove-Module -Name AppsUtils"
-        ]
-    },
-    "uninstaller": {
-        "script": [
-            "if (-not (Get-Service -Name \"FlClashHelperService\" -ErrorAction SilentlyContinue)) { return }",
-            "Write-Host \"`nInstallation of `'FlClashHelperService`' detected, it may suspend scoop uninstallation or cleanup process.\" -ForegroundColor DarkYellow",
-            "Write-Host \"In this case, open the updated app before cleanup or run following command with administrator privilege:\" -ForegroundColor DarkYellow",
-            "Write-Host \"sc.exe stop FlClashHelperService | Out-Null; sc.exe delete FlClashHelperService | Out-Null\" -ForegroundColor DarkYellow",
-            "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name apps) scripts/AppsUtils.psm1)",
-            "Dismount-ExternalRuntimeData -Target \"$env:APPDATA\\com.follow\"",
-            "Remove-Module -Name AppsUtils"
-        ]
-    },
-    "bin": "FlClash.exe",
     "shortcuts": [
         [
             "FlClash.exe",
             "FlClash"
         ]
     ],
+    "installer": {
+        "script": [
+            ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
+            "# Migrate old manifest's persist if exists",
+            "if (Test-Path \"$persist_dir\\AppData\\clash\") {",
+            "    Move-Item \"$persist_dir\\AppData\\clash\\*\" \"$persist_dir\\AppData\" -Force",
+            "    Remove-EmptyDirectory \"$persist_dir\\AppData\\clash\"",
+            "}",
+            "New-PersistDirectory \"$env:APPDATA\\com.follow\\clash\" \"$persist_dir\\AppData\" -Migrate"
+        ]
+    },
+    "pre_uninstall": [
+        "while (Get-Service -Name 'FlClashHelperService' -ErrorAction SilentlyContinue) {",
+        "    Invoke-ExternalCommand 'sc.exe' -ArgumentList @('stop', 'FlClashHelperService') -RunAs -Quiet",
+        "    Invoke-ExternalCommand 'sc.exe' -ArgumentList @('delete', 'FlClashHelperService') -RunAs -Quiet",
+        "}",
+        "$bucket = $install.bucket",
+        ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
+        "Stop-App",
+        "Remove-Junction \"$env:APPDATA\\com.follow\\clash\"",
+        "Remove-EmptyDirectory \"$env:APPDATA\\com.follow\""
+    ],
     "checkver": {
-        "github": "https://api.github.com/repos/chen08209/FlClash/releases/latest",
-        "jsonpath": "$.assets[*].browser_download_url",
-        "regex": "/releases/download/v([\\d.]+)/FlClash-([\\d.]+)-windows-amd64"
+        "github": "https://github.com/chen08209/FlClash"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/chen08209/FlClash/releases/download/v$version/FlClash-$version-windows-amd64-setup.exe"
-            },
-            "arm64": {
-                "url": "https://github.com/chen08209/FlClash/releases/download/v$version/FlClash-$version-windows-arm64-setup.exe"
+                "url": "https://github.com/chen08209/FlClash/releases/download/v$version/FlClash-$version-windows-amd64-portable.zip"
             }
-        },
-        "hash": {
-            "url": "$baseurl/FlClash-$version-SHA256SUMS"
         }
     }
 }
