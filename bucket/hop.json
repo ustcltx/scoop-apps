@@ -1,5 +1,5 @@
 {
-    "version": "0.6.7",
+    "version": "0.6.9",
     "description": "A native macOS and Windows proxy client for mihomo (Clash.Meta). Built in Go with MyGo, no webview.",
     "homepage": "https://marukolibro.github.io/Hop",
     "license": "GPL-3.0-or-later",
@@ -11,8 +11,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/marukolibro/Hop/releases/download/v0.6.7/hop-0.6.7-windows-amd64.tar.gz",
-            "hash": "7b4eda4739ffb5407bdf93277c90e5109ed7645379ee153365b52be8a8cea1e8"
+            "url": "https://github.com/marukolibro/Hop/releases/download/v0.6.9/hop-0.6.9-windows-amd64.tar.gz",
+            "hash": "b2b1aec0febe454a2bf874ea4e18d7d5861daa59bf29070b4b720fba1b114959"
         }
     },
     "bin": "Hop.exe",

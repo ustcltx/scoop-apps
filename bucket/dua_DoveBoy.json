@@ -1,23 +1,23 @@
 {
-    "version": "3.0.3",
+    "version": "3.1.1",
     "description": "Disk Usage Analyzer",
     "homepage": "https://github.com/Byron/dua-cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Byron/dua-cli/releases/download/v3.0.3/dua-v3.0.3-x86_64-pc-windows-msvc.zip",
-            "hash": "2fb9181079471f5e6a7a525c1508eb2a171bd2e12280a4fd2c598ec0d7993ab6",
-            "extract_dir": "dua-v3.0.3-x86_64-pc-windows-msvc"
+            "url": "https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-x86_64-pc-windows-msvc.zip",
+            "hash": "0ba10db7bbac50b010d1d11970fe70ef0e8efc27b4dbd46d9b630177bf6375b2",
+            "extract_dir": "dua-v3.1.1-x86_64-pc-windows-msvc"
         },
         "32bit": {
-            "url": "https://github.com/Byron/dua-cli/releases/download/v3.0.3/dua-v3.0.3-i686-pc-windows-msvc.zip",
-            "hash": "859a27e9cb85fa8178ded5a036e53797e04bd6a1560e2ca647749fd18d9d3e94",
-            "extract_dir": "dua-v3.0.3-i686-pc-windows-msvc"
+            "url": "https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-i686-pc-windows-msvc.zip",
+            "hash": "cc347f7faf08bffd82ca208b620e67073d2d13e09d819bd10db6489806850915",
+            "extract_dir": "dua-v3.1.1-i686-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/Byron/dua-cli/releases/download/v3.0.3/dua-v3.0.3-aarch64-pc-windows-msvc.zip",
-            "hash": "819089139924baa9de90185d27ff29eb0d6659e0bd699aabab91d05bd22c1f86",
-            "extract_dir": "dua-v3.0.3-aarch64-pc-windows-msvc"
+            "url": "https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-aarch64-pc-windows-msvc.zip",
+            "hash": "5fc8e4ed473bb03311d790bc2c083f3c3e17c626f9d178126ca1fee220c1a968",
+            "extract_dir": "dua-v3.1.1-aarch64-pc-windows-msvc"
         }
     },
     "bin": "dua.exe",

@@ -1,5 +1,5 @@
 {
-    "version": "44190ccc82d2e99d5cf879f31015e51342b20523",
+    "version": "6f1b91c0faded5b7656120b17aa23f3ea345c890",
     "description": "Globally set File Explorer folder views",
     "homepage": "https://github.com/LesFerch/WinSetView",
     "license": "MIT",
@@ -7,9 +7,9 @@
         "\"Microsoft (R) HTML Application host\" is required to be the default \"Open with\" application for `.hta` files.",
         "View full details on how to do this at https://github.com/LesFerch/WinSetView/blob/main/DownloadHelp.md#how-to-correct-the-hta-file-association"
     ],
-    "url": "https://github.com/LesFerch/WinSetView/archive/44190ccc82d2e99d5cf879f31015e51342b20523.zip",
-    "hash": "5b55d0f3a70655f5b2e2864c15dea7b310190c547aa9557aaacca206a385d3ac",
-    "extract_dir": "WinSetView-44190ccc82d2e99d5cf879f31015e51342b20523",
+    "url": "https://github.com/LesFerch/WinSetView/archive/6f1b91c0faded5b7656120b17aa23f3ea345c890.zip",
+    "hash": "f09b842b8d95523fc1012731082a568148b6af557b36b178b167bc10c7a67dfa",
+    "extract_dir": "WinSetView-6f1b91c0faded5b7656120b17aa23f3ea345c890",
     "shortcuts": [
         [
             "WinSetView.exe",

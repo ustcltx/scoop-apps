@@ -1,0 +1,35 @@
+{
+	"version": "2026-12-04",
+	"description": "A Flash Player emulator written in Rust",
+	"homepage": "https://ruffle.rs/",
+	"license": {
+		"identifier": "Apache License & MIT License",
+		"url": "https://github.com/ruffle-rs/ruffle/blob/master/LICENSE.md"
+	},
+	"architecture": {
+		"64bit": {
+			"url": "https://github.com/ruffle-rs/ruffle/releases/download/nightly-2026-12-04/ruffle-nightly-2026_12_04-windows-x86_64.zip",
+			"hash": "e025ff2de678d9eb137b99f7d711e34f657a3fb9fc7c578cfffdf807847c4926"
+		},
+		"32bit": {
+			"url": "https://github.com/ruffle-rs/ruffle/releases/download/nightly-2026-12-04/ruffle-nightly-2026_12_04-windows-x86_32.zip",
+			"hash": "52b111602749cd8c22a033c473d0f1111f6354450eed0792a57f47f3cab9b113"
+		}
+	},
+	"shortcuts": [["ruffle.exe", "Ruffle"]],
+	"checkver": {
+		"url": "https://api.github.com/repos/ruffle-rs/ruffle/releases",
+		"jsonpath": "$[0].tag_name",
+		"regex": "nightly-([\\d-]+)"
+	},
+	"autoupdate": {
+		"architecture": {
+			"64bit": {
+				"url": "https://github.com/ruffle-rs/ruffle/releases/download/nightly-$version/ruffle-nightly-$underscoreVersion-windows-x86_64.zip"
+			},
+			"32bit": {
+				"url": "https://github.com/ruffle-rs/ruffle/releases/download/nightly-$version/ruffle-nightly-$underscoreVersion-windows-x86_32.zip"
+			}
+		}
+	}
+}

@@ -1,12 +1,12 @@
 {
-    "version": "1.1.104",
+    "version": "1.1.106",
     "description": "Qoder command-line interface",
     "homepage": "https://qoder.com/",
     "license": "proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://qoder-ide.oss-accelerate.aliyuncs.com/qodercli/releases/1.1.104/qodercli-windows-x64.zip",
-            "hash": "88fa82e683bd893a6ee1564ed18652f9bebbd5ce645f1382c356a49dd935f959"
+            "url": "https://qoder-ide.oss-accelerate.aliyuncs.com/qodercli/releases/1.1.106/qodercli-windows-x64.zip",
+            "hash": "d9f18de69e27764835f1548045723c5f250d82218c9192281df4fa69a27279fa"
         }
     },
     "bin": "qodercli.exe",
