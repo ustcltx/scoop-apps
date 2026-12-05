@@ -1,12 +1,12 @@
 {
-    "version": "0.35.1",
+    "version": "0.36.0",
     "description": "Free, open-source conversation memory app for the AI you already use.",
     "homepage": "https://useminutes.app",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/silverstein/minutes/releases/download/v0.35.1/minutes-windows-x64.zip",
-            "hash": "d2846415861e1fb49adf3862be6ce58b7951f2e86779548a6b8eb1f82acc7fd8"
+            "url": "https://github.com/silverstein/minutes/releases/download/v0.36.0/minutes-windows-x64.zip",
+            "hash": "c739784c425d966c888d45375e8dd1a8c27da9f9b41b2cf6b3fb80d5c8296fb4"
         }
     },
     "bin": "minutes.exe",

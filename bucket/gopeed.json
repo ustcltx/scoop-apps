@@ -1,40 +1,31 @@
 {
-    "##": "The installer is made with InnoSetup.",
-    "version": "2.0.0",
-    "description": "High speed downloader that supports all platforms.",
     "homepage": "https://github.com/GopeedLab/gopeed",
+    "description": "A high-speed downloader developed by Golang + Flutter, supports (HTTP, BitTorrent, Magnet) protocol, and supports all platforms.",
     "license": "GPL-3.0-only",
+    "version": "2.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-windows-amd64.exe",
-            "hash": "afd8283bf34c9532f5033a29b5838d80652dfdbd8a932b4111404c18e36b9307"
-        },
-        "arm64": {
-            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-windows-arm64.exe",
-            "hash": "39b03bd24386349ac28dce27b33d043474389fee3b4355ad0bb8f63b87654960"
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-windows-amd64-portable.zip",
+            "hash": "c2849d59e4b71e088c9a92fc3538a742d7b8736cb431b64cd99d7d5284b8f285"
         }
     },
-    "innosetup": true,
-    "bin": "gopeed.exe",
+    "pre_install": "if(!(Test-Path \"$persist_dir\\gopeed.db\")) { New-Item \"$dir\\gopeed.db\" -ItemType File -Force | Out-Null }",
+    "persist": [
+        "extensions",
+        ".extensions",
+        "gopeed.db"
+    ],
     "shortcuts": [
         [
             "gopeed.exe",
             "Gopeed"
         ]
     ],
-    "persist": "storage",
-    "checkver": {
-        "github": "https://api.github.com/repos/GopeedLab/gopeed/releases/latest",
-        "jp": "$.tag_name",
-        "regex": "v([\\d.]+)"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/GopeedLab/gopeed/releases/download/v$version/Gopeed-v$version-windows-amd64.exe"
-            },
-            "arm64": {
-                "url": "https://github.com/GopeedLab/gopeed/releases/download/v$version/Gopeed-v$version-windows-arm64.exe"
+                "url": "https://github.com/GopeedLab/gopeed/releases/download/v$version/Gopeed-v$version-windows-amd64-portable.zip"
             }
         }
     }
