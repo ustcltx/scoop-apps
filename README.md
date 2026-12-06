@@ -61,8 +61,8 @@ scoop bucket add apps https://github.com/kkzzhizhou/scoop-apps
 - arch3rPro/PST-Bucket
 - borger/scoop-galaxy-integrations
 - TheRandomLabs/Scoop-Spotify
-- TheCjw/scoop-retools
 - ScoopInstaller/Nirsoft
+- TheCjw/scoop-retools
 - kodybrown/scoop-nirsoft
 - TheRandomLabs/scoop-nonportable
 - littleli/scoop-clojure

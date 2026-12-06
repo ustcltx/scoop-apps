@@ -1,5 +1,5 @@
 {
-    "version": "46756292299",
+    "version": "47653664713",
     "description": "Chat client for https://twitch.tv",
     "homepage": "https://github.com/Chatterino/chatterino2",
     "license": "MIT",
@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/Chatterino/chatterino2/releases/download/nightly-build/chatterino-windows-x86-64-Qt-6.8.3.zip",
-            "hash": "2461e0137f9a796b27e13f5841819453b221cefba292ea72779582ef33dca62a"
+            "hash": "501d0fdf09970cf131c8fa8a2af11cdb92a4b5eb84ee50d04bed837142861f22"
         }
     },
     "extract_dir": "Chatterino2",

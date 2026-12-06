@@ -1,13 +1,13 @@
 {
-    "version": "2026-12-04-d94aa74",
+    "version": "2026-12-06-c26ff89",
     "description": "A fast, friendly, functional language (nightly version).",
     "homepage": "https://www.roc-lang.org",
     "license": "UPL-1.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/roc-lang/nightlies/releases/download/nightly-2026-12-04-d94aa74/roc_nightly-windows_x86_64-2026-12-04-d94aa74.zip",
-            "hash": "a7e2c522ab336d1387b9863868ec2a025cd63d321a2f5dd04c689515df721774",
-            "extract_dir": "roc_nightly-windows_x86_64-2026-12-04-d94aa74"
+            "url": "https://github.com/roc-lang/nightlies/releases/download/nightly-2026-12-06-c26ff89/roc_nightly-windows_x86_64-2026-12-06-c26ff89.zip",
+            "hash": "5f666bbb351b7091fb4e47fb2bb87158b5fa65568b8e4e416044ad9bee25b105",
+            "extract_dir": "roc_nightly-windows_x86_64-2026-12-06-c26ff89"
         }
     },
     "bin": "roc.exe",

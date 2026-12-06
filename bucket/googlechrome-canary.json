@@ -1,5 +1,5 @@
 {
-    "version": "161.0.8202.0",
+    "version": "161.0.8205.0",
     "description": "Fast, secure, and free web browser, built for the modern web.",
     "homepage": "https://www.google.com/chrome/canary",
     "license": {
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dl.google.com/release2/chrome/g6qq6qqdshjoyjay7ko4j3k37q_161.0.8202.0/161.0.8202.0_chrome_installer_uncompressed.exe#/dl.7z",
-            "hash": "c7c58d78ac6ce4acf533c9dfeaec980c1517664973ccb7edfc1bd49eaab02ca7"
+            "url": "https://dl.google.com/release2/chrome/bucwktevgc563cdzqe6wvh7f_161.0.8205.0/161.0.8205.0_chrome_installer_uncompressed.exe#/dl.7z",
+            "hash": "8026fb50627a967834eeab5439e4f84efbb030b87d038c2a77d341da7bab1bc6"
         },
         "32bit": {
-            "url": "https://dl.google.com/release2/chrome/lowanfpi77rr57bhsnrbqkc474_161.0.8202.0/161.0.8202.0_chrome_installer_uncompressed.exe#/dl.7z",
-            "hash": "7279cffdde5f3671bfbf14d75fcabc9b23a815da496a4ac1e6936140356f45d3"
+            "url": "https://dl.google.com/release2/chrome/acckdtu2h45xrlgdlyybgdey7yoq_161.0.8205.0/161.0.8205.0_chrome_installer_uncompressed.exe#/dl.7z",
+            "hash": "534290c9771289697202d2fb8e0df649a1065b16bdd246e3b3f317d10368bcf0"
         },
         "arm64": {
-            "url": "https://dl.google.com/release2/chrome/btplb6tixoeq3q4rvi4ufih37q_161.0.8202.0/161.0.8202.0_chrome_installer_uncompressed.exe#/dl.7z",
-            "hash": "cb7fc5150ac8b5dcda19f0b8cb4189128cefd955c1580b2a041ab8c18db322f5"
+            "url": "https://dl.google.com/release2/chrome/acxt2dkfcmmqsnyy4cvhfg3freuq_161.0.8205.0/161.0.8205.0_chrome_installer_uncompressed.exe#/dl.7z",
+            "hash": "b04a693bade5fb600713c6fc28443045e8cb395dbd7c2e488b155016802e6391"
         }
     },
     "extract_dir": "Chrome-bin",
