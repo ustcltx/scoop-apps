@@ -1,6 +1,6 @@
 {
-    "version": "20261206221916-7247cf8",
-    "description": "Xbox 360 Emulator Research Project (development version)",
+    "version": "47c5fe5",
+    "description": "Microsoft Xbox 360 emulator",
     "homepage": "https://github.com/xenia-canary/xenia-canary",
     "license": {
         "identifier": "BSD-3-Clause",
@@ -11,8 +11,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xenia-canary/xenia-canary/releases/download/7247cf8/xenia_canary_windows.7z",
-            "hash": "c9a1535373ab058538a547fa2688f8a4197237310a36b11d3b4744b638c577a0"
+            "url": "https://github.com/xenia-canary/xenia-canary/releases/download/47c5fe5/xenia_canary_windows.7z",
+            "hash": "3e1051f92b63a2af69fbe7891d6aafb8b9c58c5fbc1f7e88d65b262fcb617fde"
         }
     },
     "pre_install": [
@@ -32,11 +32,10 @@
         "   }",
         "}"
     ],
-    "bin": "xenia_canary.exe",
     "shortcuts": [
         [
             "xenia_canary.exe",
-            "Xenia Canary"
+            "Microsoft Xbox 360 [x360][xenia] (canary)"
         ]
     ],
     "persist": [
@@ -50,20 +49,13 @@
         "xenia-canary.config.toml"
     ],
     "checkver": {
-        "url": "https://github.com/xenia-canary/xenia-canary/releases.atom",
-        "script": [
-            "$xml = [xml]$page",
-            "$updated = ($xml.feed.entry | Where-Object {$_.title -ne 'canary_experimental'} | Sort-Object -Descending { $_.updated })[0].updated",
-            "$title = ($xml.feed.entry | Where-Object {$_.title -ne 'canary_experimental'} | Sort-Object -Descending { $_.updated })[0].title",
-            "Write-Output \"$updated $title\""
-        ],
-        "regex": "(?<year>\\d{4})-(?<month>\\d{2})-(?<day>\\d{2})T(?<hour>\\d{2}):(?<minute>\\d{2}):(?<second>\\d{2})Z (?<commit>[a-f0-9]+)_canary_experimental",
-        "replace": "${year}${month}${day}${hour}${minute}${second}-${commit}"
+        "url": "https://api.github.com/repos/xenia-canary/xenia-canary/releases/latest",
+        "regex": "\"tag_name\"\\s*:\\s*\"(?<version>[a-f0-9]+)\""
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/xenia-canary/xenia-canary/releases/download/$matchCommit/xenia_canary_windows.7z"
+                "url": "https://github.com/xenia-canary/xenia-canary/releases/download/$version/xenia_canary_windows.7z"
             }
         }
     }
