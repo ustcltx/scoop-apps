@@ -1262,7 +1262,7 @@ quicker.json,Scoopforge/Extras-CN
 revoke-msg-patcher.json,Scoopforge/Extras-CN
 wechat-video-downloader.json,Scoopforge/Extras-CN
 hbuilderx_Scoopforge.json,Scoopforge/Extras-CN
-baidunetdisk_Scoopforge.json,Scoopforge/Extras-CN
+baidunetdisk.json,Scoopforge/Extras-CN
 lceda-pro_Scoopforge.json,Scoopforge/Extras-CN
 heu-kms-activator.json,Scoopforge/Extras-CN
 autoclip.json,Scoopforge/Extras-CN
@@ -1337,6 +1337,7 @@ inkscape-cn.json,Scoopforge/Extras-CN
 luanti.json,ScoopInstaller/Games
 steam-rom-manager.json,ScoopInstaller/Games
 openspeedy.json,ScoopInstaller/Games
+melonds-nightly.json,ScoopInstaller/Games
 doomrunner.json,ScoopInstaller/Games
 trenchbroom.json,ScoopInstaller/Games
 supertuxkart.json,ScoopInstaller/Games
@@ -5852,7 +5853,7 @@ LastPassPocket.json,dodorz/scoop
 ShutterEncoder.json,dodorz/scoop
 gofx.json,dodorz/scoop
 SimilarImagesFinder.json,dodorz/scoop
-msgvault_dodorz.json,dodorz/scoop
+msgvault.json,dodorz/scoop
 Rove.json,dodorz/scoop
 Echosync.json,dodorz/scoop
 INetGet.json,dodorz/scoop
@@ -6769,7 +6770,7 @@ DevinDesktop.json,dodorz/scoop
 msls.json,dodorz/scoop
 F4Menu.json,dodorz/scoop
 Masterway.json,dodorz/scoop
-Alma_dodorz.json,dodorz/scoop
+Alma.json,dodorz/scoop
 DarkRoom.json,dodorz/scoop
 Lingoes.json,dodorz/scoop
 XMind2020.json,dodorz/scoop
@@ -6863,7 +6864,7 @@ snes9x_hermanjustnu.json,hermanjustnu/scoop-emulators
 betterjoy_hermanjustnu.json,hermanjustnu/scoop-emulators
 virtualjaguar.json,hermanjustnu/scoop-emulators
 ares_hermanjustnu.json,hermanjustnu/scoop-emulators
-snes9x-dev.json,hermanjustnu/scoop-emulators
+snes9x-dev_hermanjustnu.json,hermanjustnu/scoop-emulators
 vice-gtk3.json,hermanjustnu/scoop-emulators
 fceux.json,hermanjustnu/scoop-emulators
 fceux-qt-dev.json,hermanjustnu/scoop-emulators
@@ -7329,7 +7330,7 @@ autogpuaffinity.json,couleur-tweak-tips/utils
 steam-rom-manager_borger.json,borger/scoop-emulators
 bsnes-nightly.json,borger/scoop-emulators
 ryujinx_borger.json,borger/scoop-emulators
-duckstation-preview.json,borger/scoop-emulators
+duckstation-preview_borger.json,borger/scoop-emulators
 eglantine.json,borger/scoop-emulators
 xenia-canary_borger.json,borger/scoop-emulators
 scummvm-nightly_borger.json,borger/scoop-emulators
@@ -7383,7 +7384,7 @@ retroarch-nightly_borger.json,borger/scoop-emulators
 mednafen_borger.json,borger/scoop-emulators
 vita3k.json,borger/scoop-emulators
 melonds_borger.json,borger/scoop-emulators
-xemu-dev.json,borger/scoop-emulators
+xemu-dev_borger.json,borger/scoop-emulators
 shadps4-dev_borger.json,borger/scoop-emulators
 cxbx-reloaded_borger.json,borger/scoop-emulators
 lichii.json,borger/scoop-emulators
@@ -7706,6 +7707,7 @@ dyad.json,akirco/aki-apps
 terminus.json,akirco/aki-apps
 empty-recycle-bin_akirco.json,akirco/aki-apps
 redis-desktop-manager_akirco.json,akirco/aki-apps
+tim_akirco.json,akirco/aki-apps
 python_akirco.json,akirco/aki-apps
 highlight_akirco.json,akirco/aki-apps
 gsudo_akirco.json,akirco/aki-apps
@@ -8246,7 +8248,7 @@ magpie-ai.json,hu3rror/scoop-muggle
 HardDiskSentinel.json,hu3rror/scoop-muggle
 chromium-np.json,hu3rror/scoop-muggle
 nvidia-profile-inspector-revamped.json,hu3rror/scoop-muggle
-goldendict-ng_hu3rror.json,hu3rror/scoop-muggle
+goldendict-ng.json,hu3rror/scoop-muggle
 herdr-app.json,hu3rror/scoop-muggle
 dopamine.json,hu3rror/scoop-muggle
 hitomi-downloader.json,hu3rror/scoop-muggle
@@ -8370,7 +8372,7 @@ terminusplayer.json,hu3rror/scoop-muggle
 scoop-backup-KNOXDEV.json,hu3rror/scoop-muggle
 animeko_hu3rror.json,hu3rror/scoop-muggle
 pure-clash.json,hu3rror/scoop-muggle
-alma_hu3rror.json,hu3rror/scoop-muggle
+alma.json,hu3rror/scoop-muggle
 tianruoocr_hu3rror.json,hu3rror/scoop-muggle
 qaac-qtfiles.json,hu3rror/scoop-muggle
 keepassxc.json,hu3rror/scoop-muggle
@@ -8425,6 +8427,7 @@ mameui_DoveBoy.json,DoveBoy/Apps
 so-novel-with-jre.json,DoveBoy/Apps
 cloudreve-beta.json,DoveBoy/Apps
 concat-pre.json,DoveBoy/Apps
+hongguo-desktop.json,DoveBoy/Apps
 picktv.json,DoveBoy/Apps
 clashy.json,DoveBoy/Apps
 hitomi-downloader_DoveBoy.json,DoveBoy/Apps
@@ -8578,7 +8581,6 @@ watttoolkit.json,DoveBoy/Apps
 bilibilidown.json,DoveBoy/Apps
 pterm.json,DoveBoy/Apps
 network-profile-name-changer.json,DoveBoy/Apps
-hongguo-desktop.json,DoveBoy/Apps
 crystaldiskmark-shizuku-edition_DoveBoy.json,DoveBoy/Apps
 youtube-dl-gui_DoveBoy.json,DoveBoy/Apps
 mihomo_DoveBoy.json,DoveBoy/Apps
@@ -8615,6 +8617,7 @@ calctus.json,DoveBoy/Apps
 czkawka-gui.json,DoveBoy/Apps
 qq-nt_DoveBoy.json,DoveBoy/Apps
 winmole.json,DoveBoy/Apps
+hongguo-short-drama-desktop.json,DoveBoy/Apps
 anyportal_DoveBoy.json,DoveBoy/Apps
 so-novel.json,DoveBoy/Apps
 sniplite-portable.json,DoveBoy/Apps
@@ -8701,7 +8704,7 @@ remove-ms-edge.json,DoveBoy/Apps
 v2ray-rules-dat.json,DoveBoy/Apps
 sandboxie-plus-np_DoveBoy.json,DoveBoy/Apps
 http-downloader.json,DoveBoy/Apps
-rustdesk_DoveBoy.json,DoveBoy/Apps
+rustdesk.json,DoveBoy/Apps
 quickclipboard-portable.json,DoveBoy/Apps
 wordcraft.json,DoveBoy/Apps
 vivetool_DoveBoy.json,DoveBoy/Apps
@@ -8717,6 +8720,7 @@ bleachbit.json,DoveBoy/Apps
 wechatrealfriends.json,DoveBoy/Apps
 flclash_DoveBoy.json,DoveBoy/Apps
 gping_DoveBoy.json,DoveBoy/Apps
+hongguo-desktop-it00021hot.json,DoveBoy/Apps
 xiadown.json,DoveBoy/Apps
 64gram.json,DoveBoy/Apps
 driverstoreexplorer.json,DoveBoy/Apps
@@ -8754,6 +8758,7 @@ wpsoffice-cn.json,DoveBoy/Apps
 gitextensions.json,DoveBoy/Apps
 picpick.json,DoveBoy/Apps
 zephyr-portable.json,DoveBoy/Apps
+mydouyin_DoveBoy.json,DoveBoy/Apps
 nilesoft-shell.json,DoveBoy/Apps
 mame.json,DoveBoy/Apps
 mpv.json,DoveBoy/Apps
@@ -8762,6 +8767,7 @@ z_DoveBoy.json,DoveBoy/Apps
 anyportal-portable.json,DoveBoy/Apps
 liveautorecord.json,DoveBoy/Apps
 lsar.json,DoveBoy/Apps
+hongguo-manju-desktop.json,DoveBoy/Apps
 mocreak.json,DoveBoy/Apps
 qplayer-portable.json,DoveBoy/Apps
 sing-box-beta.json,DoveBoy/Apps
@@ -8890,6 +8896,7 @@ patchy-portable.json,DoveBoy/Apps
 pnpm-tab-completion.json,DoveBoy/Apps
 clashmi_DoveBoy.json,DoveBoy/Apps
 xcmusic.json,DoveBoy/Apps
+hongguo-desktop-a312354805.json,DoveBoy/Apps
 lanzou-gui.json,DoveBoy/Apps
 gsudo_DoveBoy.json,DoveBoy/Apps
 dtv.json,DoveBoy/Apps
@@ -8919,6 +8926,7 @@ drift-portable.json,DoveBoy/Apps
 modernflyouts.json,DoveBoy/Apps
 winrar-keygen-gui.json,DoveBoy/Apps
 mangodisk-cli.json,DoveBoy/Apps
+hongguo-desktop-dddmiku.json,DoveBoy/Apps
 tabby_DoveBoy.json,DoveBoy/Apps
 xx-net.json,DoveBoy/Apps
 chatall_DoveBoy.json,DoveBoy/Apps
@@ -9465,7 +9473,7 @@ ali.json,DoveBoy/Apps
 starship_DoveBoy.json,DoveBoy/Apps
 motrix.json,DoveBoy/Apps
 folder-painter.json,DoveBoy/Apps
-wechat_DoveBoy.json,DoveBoy/Apps
+wechat.json,DoveBoy/Apps
 stable-diffusion-webui.json,DoveBoy/Apps
 handbrake-cli_DoveBoy.json,DoveBoy/Apps
 aictionary.json,DoveBoy/Apps
@@ -9797,7 +9805,7 @@ thunderbird-fa.json,naderi/scoop-bucket
 edge-portable.json,naderi/scoop-bucket
 win-aio.json,naderi/scoop-bucket
 mitec-windows-registry-recovery.json,naderi/scoop-bucket
-encrypto.json,naderi/scoop-bucket
+encrypto_naderi.json,naderi/scoop-bucket
 officetoolplus_naderi.json,naderi/scoop-bucket
 dev-cpp_naderi.json,naderi/scoop-bucket
 wavepad_naderi.json,naderi/scoop-bucket
@@ -10245,7 +10253,7 @@ dismplus.json,WinApps-share/WinApps-bucket
 wsm.json,WinApps-share/WinApps-bucket
 softcnkiller.json,WinApps-share/WinApps-bucket
 spleeter-gui.json,WinApps-share/WinApps-bucket
-vscode_WinApps-share.json,WinApps-share/WinApps-bucket
+vscode.json,WinApps-share/WinApps-bucket
 picgo_WinApps-share.json,WinApps-share/WinApps-bucket
 wiztree-np.json,WinApps-share/WinApps-bucket
 listen1.json,WinApps-share/WinApps-bucket
@@ -13136,7 +13144,7 @@ bageshuo.json,LaelLuo/scoop
 claude-code_LaelLuo.json,LaelLuo/scoop
 pnpm_LaelLuo.json,LaelLuo/scoop
 picacg-qt_LaelLuo.json,LaelLuo/scoop
-multica_LaelLuo.json,LaelLuo/scoop
+multica.json,LaelLuo/scoop
 github-stars-manager.json,LaelLuo/scoop
 figma_LaelLuo.json,LaelLuo/scoop
 grok-bot.json,LaelLuo/scoop
@@ -13173,12 +13181,12 @@ easytshark_LaelLuo.json,LaelLuo/scoop
 utools_LaelLuo.json,LaelLuo/scoop
 feishu_LaelLuo.json,LaelLuo/scoop
 cindy_LaelLuo.json,LaelLuo/scoop
-google-antigravity-app_LaelLuo.json,LaelLuo/scoop
+google-antigravity-app.json,LaelLuo/scoop
 autoglm_LaelLuo.json,LaelLuo/scoop
 aionui_LaelLuo.json,LaelLuo/scoop
 workbuddy_LaelLuo.json,LaelLuo/scoop
 claude_LaelLuo.json,LaelLuo/scoop
-google-antigravity_LaelLuo.json,LaelLuo/scoop
+google-antigravity.json,LaelLuo/scoop
 traycer_LaelLuo.json,LaelLuo/scoop
 t3-code.json,LaelLuo/scoop
 wechat_LaelLuo.json,LaelLuo/scoop
@@ -14941,7 +14949,7 @@ antigravity-tools.json,zeldrisho/scoop-bucket
 windowsdesktop-runtime-lts_zeldrisho.json,zeldrisho/scoop-bucket
 proton-pass_zeldrisho.json,zeldrisho/scoop-bucket
 powertoys_zeldrisho.json,zeldrisho/scoop-bucket
-gemini-cli_zeldrisho.json,zeldrisho/scoop-bucket
+gemini-cli.json,zeldrisho/scoop-bucket
 hwinfo_zeldrisho.json,zeldrisho/scoop-bucket
 dotnet-sdk-lts_zeldrisho.json,zeldrisho/scoop-bucket
 ente-auth_zeldrisho.json,zeldrisho/scoop-bucket
@@ -14998,7 +15006,7 @@ avplay.json,Myraxion/Rojem-Scoop
 wx-key.json,Myraxion/Rojem-Scoop
 zedg_Myraxion.json,Myraxion/Rojem-Scoop
 herdr-core_Myraxion.json,Myraxion/Rojem-Scoop
-tinymediamanager_Myraxion.json,Myraxion/Rojem-Scoop
+tinymediamanager.json,Myraxion/Rojem-Scoop
 flclash-patched.json,Myraxion/Rojem-Scoop
 7zip-zstd-totalcmd.json,Myraxion/Rojem-Scoop
 temurin21-jdk_Myraxion.json,Myraxion/Rojem-Scoop
@@ -15040,6 +15048,7 @@ steam-account-switcher.json,Myraxion/Rojem-Scoop
 tinta.json,Myraxion/Rojem-Scoop
 7zip-zstd_Myraxion.json,Myraxion/Rojem-Scoop
 netcatty_Myraxion.json,Myraxion/Rojem-Scoop
+browserskill.json,Myraxion/Rojem-Scoop
 opencli-app.json,Myraxion/Rojem-Scoop
 powerrun_Myraxion.json,Myraxion/Rojem-Scoop
 xiaoyao-quickjump.json,Myraxion/Rojem-Scoop
@@ -15064,6 +15073,7 @@ autohotkey1.json,Myraxion/Rojem-Scoop
 yueyuan.json,Myraxion/Rojem-Scoop
 potatonv.json,Myraxion/Rojem-Scoop
 boss-key.json,Myraxion/Rojem-Scoop
+gemini-desktop.json,Myraxion/Rojem-Scoop
 memospot.json,Myraxion/Rojem-Scoop
 ffmpeg-shared-yt-dlp-nightly_Myraxion.json,Myraxion/Rojem-Scoop
 rime-wanxiang-update-py.json,Myraxion/Rojem-Scoop
@@ -15138,6 +15148,7 @@ goldberg-steam-emulator.json,Myraxion/Rojem-Scoop
 handwrite-sim-rs.json,Myraxion/Rojem-Scoop
 immich-go-gui.json,Myraxion/Rojem-Scoop
 rustystar.json,Myraxion/Rojem-Scoop
+oh-my-webbridge.json,Myraxion/Rojem-Scoop
 workdaddy.json,Myraxion/Rojem-Scoop
 lottieviewconvert.json,Myraxion/Rojem-Scoop
 ulister.json,Myraxion/Rojem-Scoop
@@ -17052,7 +17063,7 @@ llvm-arm64_wanstarge.json,wanstarge/scoopx
 rust_wanstarge.json,wanstarge/scoopx
 maven_wanstarge.json,wanstarge/scoopx
 go_wanstarge.json,wanstarge/scoopx
-evernote_plutotree.json,plutotree/scoop-bucket
+evernote.json,plutotree/scoop-bucket
 cos-browser.json,plutotree/scoop-bucket
 hbuilderx_plutotree.json,plutotree/scoop-bucket
 sarasa-mono-sc-unhinted.json,plutotree/scoop-bucket
