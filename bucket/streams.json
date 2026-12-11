@@ -1,32 +1,39 @@
 {
-    "homepage": "https://docs.microsoft.com/en-us/sysinternals/",
+    "version": "1.61",
     "description": "Reveal NTFS alternate streams.",
+    "homepage": "https://learn.microsoft.com/sysinternals/downloads/streams",
     "license": {
         "identifier": "Freeware",
-        "url": "https://docs.microsoft.com/en-us/sysinternals/license-terms"
+        "url": "https://learn.microsoft.com/sysinternals/license-terms"
     },
-    "version": "1.61",
     "url": "https://download.sysinternals.com/files/Streams.zip",
     "hash": "500a638bc0c00a0ac79262704c2db0c5f1b51af8b894089724b235363937a6a4",
-    "checkver": {
-        "url": "https://docs.microsoft.com/en-us/sysinternals/downloads/streams",
-        "re": "Streams\\s(?:v|V)?([\\d.]+)"
-    },
-    "autoupdate": {
-        "url": "https://download.sysinternals.com/files/Streams.zip"
-    },
     "architecture": {
-        "32bit": {
-            "bin": "streams.exe"
-        },
         "64bit": {
             "bin": [
                 [
                     "streams64.exe",
                     "streams"
-                ],
-                "streams64.exe"
+                ]
+            ]
+        },
+        "32bit": {
+            "bin": "streams.exe"
+        },
+        "arm64": {
+            "bin": [
+                [
+                    "streams64a.exe",
+                    "streams"
+                ]
             ]
         }
+    },
+    "checkver": {
+        "url": "https://raw.githubusercontent.com/MicrosoftDocs/sysinternals/main/sysinternals/downloads/streams.md",
+        "regex": "#.*?v([\\d.]+)"
+    },
+    "autoupdate": {
+        "url": "https://download.sysinternals.com/files/Streams.zip"
     }
 }

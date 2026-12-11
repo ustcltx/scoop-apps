@@ -1,5 +1,5 @@
 {
-    "version": "1.49",
+    "version": "1.51",
     "description": "Open-source image editor focused on PSD compatibility and workflows familiar to Adobe Photoshop users.",
     "homepage": "https://github.com/SethRobinson/Patchy",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SethRobinson/Patchy/releases/download/v1.49/PatchyWindowsInstaller.exe#/dl.7z",
-            "hash": "b44e39e50e38771124f11e97f0b3ec397a0791373ec818115269d886afce6343"
+            "url": "https://github.com/SethRobinson/Patchy/releases/download/v1.51/PatchyWindowsInstaller.exe#/dl.7z",
+            "hash": "e72fc4fed03b0786d1756f011025ed344310c59cc48a5c796bcac8262586f26a"
         },
         "arm64": {
-            "url": "https://github.com/SethRobinson/Patchy/releases/download/v1.49/PatchyWindowsArm64Installer.exe#/dl.7z",
-            "hash": "d1fc90f509e5b352654cf0674656b9353d50cb070133f00ff5e28487bf7f47e5"
+            "url": "https://github.com/SethRobinson/Patchy/releases/download/v1.51/PatchyWindowsArm64Installer.exe#/dl.7z",
+            "hash": "9660817e701de9836962048d6b939dfb096351408bef06a5a34b2fa9785920a2"
         }
     },
     "pre_install": [

@@ -1,16 +1,16 @@
 {
-    "version": "3.6.0-beta.36",
+    "version": "3.6.1-beta.1",
     "description": "Supabase CLI (beta channel).",
     "homepage": "https://supabase.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/supabase/cli/releases/download/v3.6.0-beta.36/supabase_3.6.0-beta.36_windows_amd64.zip",
-            "hash": "0c0311542da01cc27dd6f2d86957723a70e772613c3bd8155cfee71130510d4f"
+            "url": "https://github.com/supabase/cli/releases/download/v3.6.1-beta.1/supabase_3.6.1-beta.1_windows_amd64.zip",
+            "hash": "36771dafc6012ef50489a26e63be0fc4b13f8527b057584c9dd42290ea1ace8d"
         },
         "arm64": {
-            "url": "https://github.com/supabase/cli/releases/download/v3.6.0-beta.36/supabase_3.6.0-beta.36_windows_arm64.zip",
-            "hash": "28558e35ebfbd1c7b1abb35ef9963aea124645845aee374eb14fafacfb6b5c4e"
+            "url": "https://github.com/supabase/cli/releases/download/v3.6.1-beta.1/supabase_3.6.1-beta.1_windows_arm64.zip",
+            "hash": "03a8ba6e27fc3644c3e31983bbeb1e02af0a0f4587aaa69bb6cb9f6717f47ecb"
         }
     },
     "bin": "supabase.exe",

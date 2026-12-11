@@ -1,40 +1,43 @@
 {
     "version": "2027.1.0",
-    "description": "The main goal of UniGetUI is to create an intuitive GUI for the most common CLI package managers for Windows.",
-    "homepage": "https://github.com/marticliment/UniGetUI/",
-    "license": "LGPL-2.1-only",
-    "changelog": "https://github.com/marticliment/UniGetUI/releases",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/Devolutions/UniGetUI/releases/download/v2027.1.0/UniGetUI.x64.zip",
-            "hash": "c5cba7e3435b7204f54b36b6a2149b14e6a4297d37eb0fab4f8081d908b30b5c"
-        },
-        "arm64": {
-            "url": "https://github.com/Devolutions/UniGetUI/releases/download/v2027.1.0/UniGetUI.arm64.zip",
-            "hash": "e2eacbc009af86e7e0727e0140109026e6e0cabd60fb51fc4f9404a61cbe8caa"
-        }
+    "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
+    "homepage": "https://devolutions.net/unigetui/",
+    "license": {
+        "identifier": "MIT license",
+        "url": "https://github.com/Devolutions/UniGetUI#MIT-1-ov-file"
     },
+    "url": "https://github.com/Devolutions/UniGetUI/releases/download/v2027.1.0/UniGetUI.Installer.exe",
+    "hash": "4e5f6cf2eaebcef1dbf5ef397fd35472d57c23ba06fa08be1b23803cb5982e94",
+    "innosetup": true,
+    "pre_install": [
+        "$Files = [string[]](",
+        "    [System.IO.Path]::Combine($dir,'ForceUniGetUIPortable')",
+        ")",
+        "$Files.ForEach{",
+        "    if (-not [System.IO.File]::Exists($_)) {",
+        "        $null = [System.IO.File]::Create($_)",
+        "    }",
+        "}"
+    ],
     "shortcuts": [
         [
             "UniGetUI.exe",
             "UniGetUI"
         ]
     ],
-    "checkver": "github",
+    "persist": [
+        "ForceUniGetUIPortable",
+        "Settings"
+    ],
+    "checkver": {
+        "github": "https://api.github.com/repos/Devolutions/UniGetUI/releases/latest",
+        "jp": "$.tag_name",
+        "regex": "v([\\d.]+)"
+    },
     "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/Devolutions/UniGetUI/releases/download/v$version/UniGetUI.x64.zip",
-                "hash": {
-                    "mode": "github"
-                }
-            },
-            "arm64": {
-                "url": "https://github.com/Devolutions/UniGetUI/releases/download/v$version/UniGetUI.arm64.zip",
-                "hash": {
-                    "mode": "github"
-                }
-            }
+        "url": "https://github.com/Devolutions/UniGetUI/releases/download/v$version/UniGetUI.Installer.exe",
+        "hash": {
+            "url": "$baseurl/checksums.txt"
         }
     }
 }

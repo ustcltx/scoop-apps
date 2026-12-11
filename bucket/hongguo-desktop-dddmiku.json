@@ -1,5 +1,5 @@
 {
-    "version": "1.5.17",
+    "version": "1.5.21",
     "description": "独立源码架构的红果桌面播放器 · Electron / React / TypeScript",
     "homepage": "https://github.com/dddmiku/hongguo-desktop",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dddmiku/hongguo-desktop/releases/download/v1.5.17/hongguo-1.5.17-setup.exe#/dl.7z",
-            "hash": "ed89f6db7f53c1440bc3ba2a9141c1284f024d80cd06be5d7921f43144b28cc5",
+            "url": "https://github.com/dddmiku/hongguo-desktop/releases/download/v1.5.21/hongguo-1.5.21-setup.exe#/dl.7z",
+            "hash": "67a994c1cccb0261077b6c1b94d2f2165ed215cc7358249e509d3eaf55b73d4e",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\" -Force -Recurse",
