@@ -1,59 +1,71 @@
 {
-    "version": "16.8.0.34767",
-    "description": "向日葵 for Windows 安装后即可发起和接受远程控制，提供安全顺畅的远程体验",
+    "version": "16.8.0.34767-16.8.0.33445",
+    "description": "Sunlogin by Oray",
     "homepage": "https://sunlogin.oray.com/",
     "license": {
         "identifier": "Freeware"
     },
     "architecture": {
         "64bit": {
-            "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Sunlogin/SUNLOGIN_X_WINDOWS_x64_16.8.0.34767.exe#/SunloginClient.exe",
-            "hash": "30f049cd70f8fd34f0f3a7a288bbfc7ac56ebebc1e0d9f5c8211f4ae3e376ea1"
+            "url": "https://dl.oray.com/sl/windows/AweSun_16.8.0.34767_x64.exe#/no-referer-sourceforge.net/SunloginClient.exe",
+            "hash": "md5:841c123810222f1443e02c2daf997e55"
         },
         "32bit": {
-            "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Sunlogin/SUNLOGIN_X_WINDOWS_16.8.0.33445.exe#/SunloginClient.exe",
-            "hash": "4330ab23c998566fa3d016c980ad097fc98dd86592c7ae54dc493817800dc643"
+            "url": "https://dl.oray.com/sl/windows/AweSun_16.8.0.33445_x86.exe#/no-referer-sourceforge.net/SunloginClient.exe",
+            "hash": "md5:4c952644ccff1d3282fab4eb49093174"
         }
+    },
+    "installer": {
+        "script": [
+            "$exe = Get-Item -LiteralPath \"$dir\\SunloginClient.exe\"",
+            "$signature = Get-AuthenticodeSignature -LiteralPath $exe.FullName",
+            "if ($signature.Status -ne 'Valid' -or $signature.SignerCertificate.Subject -notmatch 'SERIALNUMBER=91310110787862412B\\b') { throw 'Invalid Sunlogin publisher signature' }",
+            "$build = $exe.VersionInfo.ProductVersion",
+            "$expected = if ($architecture -eq '64bit') { $version.Split('-')[0] } else { $version.Split('-')[1] }",
+            "if ($build -ne $expected) { throw \"Expected Sunlogin $expected, got $build\" }",
+            "$path = 'HKCU:\\Software\\Oray\\SunLogin\\SunloginClient'",
+            "if (!(Test-Path -LiteralPath $path)) { New-Item -Path $path -ErrorAction Stop | Out-Null }",
+            "New-ItemProperty -LiteralPath $path -Name \"${build}_IsRunSeted\" -Value '1' -PropertyType String -Force -ErrorAction Stop | Out-Null"
+        ]
     },
     "shortcuts": [
         [
             "SunloginClient.exe",
-            "向日葵个人版"
+            "Sunlogin"
         ]
     ],
     "checkver": {
+        "url": "https://client-api.oray.com/softwares/SUNLOGIN_X_WINDOWS?x64=1",
         "script": [
-            "$base = 'https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Sunlogin'",
-            "function Get-Ver($name) {",
-            "    foreach ($i in 1..4) {",
-            "        try {",
-            "            $r = Invoke-RestMethod \"$base/$name\" -TimeoutSec 30",
-            "            if ($r) { return \"$r\".Trim() }",
-            "        } catch { }",
-            "        Start-Sleep -Seconds 2",
-            "    }",
-            "    return ''",
+            "# Oray rejects Scoop's Referer. The local sourceforge.net fragment suppresses it for both native and aria2 downloads.",
+            "$x64 = $page | ConvertFrom-Json",
+            "$x86 = Invoke-RestMethod 'https://client-api.oray.com/softwares/SUNLOGIN_X_WINDOWS?x64=0' -TimeoutSec 30 -ErrorAction Stop",
+            "if ($x64.isx64 -ne $true -or $x86.isx64 -ne $false) { throw 'Unexpected Sunlogin architecture' }",
+            "foreach ($release in $x64, $x86) {",
+            "    if ($release.isvalid -ne $true -or $release.versiontype -ne 'stable' -or $release.md5 -notmatch '^[a-f0-9]{32}$') { throw 'Invalid Sunlogin release metadata' }",
+            "    $arch = if ($release.isx64) { 'x64' } else { 'x86' }",
+            "    if ($release.downloadurl -notmatch '^https://[\\w-]+\\.oray\\.com/sl/windows/[\\w.-]+_(\\d+(?:\\.\\d+){3})_(x64|x86)\\.exe$' -or $Matches[1] -ne $release.versionno -or $Matches[2] -ne $arch) { throw 'Sunlogin filename does not match release' }",
             "}",
-            "$x64 = Get-Ver 'SUNLOGIN_X_WINDOWS_x64.exe.ver'",
-            "$x86 = Get-Ver 'SUNLOGIN_X_WINDOWS.exe.ver'",
-            "if (!$x64) { throw 'failed to read SUNLOGIN_X_WINDOWS_x64.exe.ver' }",
-            "return \"$x64 $x86\""
+            "\"$($x64.versionno)-$($x86.versionno) $($x64.downloadurl.Split('/')[-1]) $($x86.downloadurl.Split('/')[-1])\""
         ],
-        "regex": "^(?<x64>[\\d.]+)\\s+(?<x86>[\\d.]+)$",
-        "replace": "${x64}"
+        "regex": "^(\\d+(?:\\.\\d+){3}-\\d+(?:\\.\\d+){3}) (?<win64>[\\w.-]+\\.exe) (?<win32>[\\w.-]+\\.exe)$"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Sunlogin/SUNLOGIN_X_WINDOWS_x64_$matchX64.exe#/SunloginClient.exe"
+                "url": "https://dl.oray.com/sl/windows/$matchWin64#/no-referer-sourceforge.net/SunloginClient.exe",
+                "hash": {
+                    "url": "https://client-api.oray.com/softwares/SUNLOGIN_X_WINDOWS?x64=1",
+                    "jp": "$.md5"
+                }
             },
             "32bit": {
-                "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Sunlogin/SUNLOGIN_X_WINDOWS_$matchX86.exe#/SunloginClient.exe"
+                "url": "https://dl.oray.com/sl/windows/$matchWin32#/no-referer-sourceforge.net/SunloginClient.exe",
+                "hash": {
+                    "url": "https://client-api.oray.com/softwares/SUNLOGIN_X_WINDOWS?x64=0",
+                    "jp": "$.md5"
+                }
             }
-        },
-        "hash": {
-            "url": "$url.sha256",
-            "mode": "extract"
         }
     }
 }
