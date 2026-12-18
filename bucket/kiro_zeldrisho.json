@@ -1,12 +1,12 @@
 {
-    "version": "1.7.43",
+    "version": "1.7.61",
     "description": "AI IDE for prototype to production",
     "homepage": "https://kiro.dev",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://prod.download.desktop.kiro.dev/releases/stable/win32-x64/signed/1.7.43/kiro-ide-1.7.43-stable-win32-x64.zip",
-            "hash": "f99f5e5e7e3864ba89dd7c93ca8ede80f1aaa52139257fefb38eb883c691d310"
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/win32-x64/signed/1.7.61/kiro-ide-1.7.61-stable-win32-x64.zip",
+            "hash": "59cd8b9f6b5e3c839d427f51bbcf57f38d1b3b9a8a46420e2d28c5a46a705478"
         }
     },
     "bin": [

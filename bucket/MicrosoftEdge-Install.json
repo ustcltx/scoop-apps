@@ -1,6 +1,6 @@
 {
     "##": "Checkver URL https://docs.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel",
-    "version": "159.0.4402.55",
+    "version": "159.0.4402.72",
     "description": "Microsoft Edge. The chromium based Microsoft Edge browser.",
     "homepage": "https://www.microsoft.com/en-us/edge/business",
     "license": {
@@ -11,11 +11,11 @@
     "architecture": {
         "64bit": {
             "url": "http://go.microsoft.com/fwlink/?LinkID=2093437#/setup.msi_",
-            "hash": "9c8bfc0a2b32eb8843732d334fae4de72fb6801b5e0f8d45461d4a6244a2ab9c"
+            "hash": "72e4456828bf437f9976329fe8fd05d3c9b34f0f528f471dc12c4118827902d5"
         },
         "32bit": {
             "url": "http://go.microsoft.com/fwlink/?LinkID=2093505#/setup.msi_",
-            "hash": "6c8dc2fcd7ed82d81e98129330b6a61dbd447b4c1dfa94238bffa6d9317b84a2"
+            "hash": "61fce20044b7dbc1b3266e48d704af8e12571327f6c48e0070cf16c6086df689"
         }
     },
     "pre_download": "Assert-Administrator",
