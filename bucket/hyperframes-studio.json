@@ -1,0 +1,22 @@
+{
+    "version": "1846",
+    "description": "AI video editor that turns raw footage into a finished video by asking",
+    "homepage": "https://hyperframes.studio/",
+    "license": "Proprietary",
+    "url": "https://hyperframes.studio/studio/download?os=windows&src=studio-hero#/dl.7z",
+    "hash": "848920a7ca2ed469287226f16c0e28f375d93fa2cb879d6f8b7f796854be5dfe",
+    "extract_dir": "$INSTDIR.new",
+    "shortcuts": [
+        [
+            "HyperFrames.exe",
+            "HyperFrames Studio"
+        ]
+    ],
+    "checkver": {
+        "url": "https://hyperframes.studio/changelog",
+        "regex": "class=\"sr-cl-entry\" id=\"b(\\d+)\""
+    },
+    "autoupdate": {
+        "url": "https://hyperframes.studio/studio/download?os=windows&src=studio-hero#/dl.7z"
+    }
+}
