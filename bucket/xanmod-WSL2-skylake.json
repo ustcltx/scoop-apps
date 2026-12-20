@@ -15,15 +15,16 @@
     "suggest": {
         "modules": "sniffer/xanmod-WSL2-addons-skylake"
     },
-    "version": "7.3.10-1.2",
-    "url": "https://github.com/Locietta/xanmod-kernel-WSL2/releases/download/7.3.10-locietta-WSL2-xanmod1.2/bzImage-skylake",
-    "hash": "da4ca04a9146f31765e676cc10d41a93056d5898657429078726e396d8f65943",
+    "version": "7.3.10-2.1",
+    "url": "https://github.com/Locietta/xanmod-kernel-WSL2/releases/download/7.3.10-locietta-WSL2-xanmod2.1/bzImage-skylake",
+    "hash": "f49030c10f83698fa565de2f64922c9f2e64524b009eb335f64deb9ffb7f7509",
     "checkver": {
         "script": [
-            "$LATEST = ((curl.exe -sL -H \"Authorization: Bearer $(Get-GitHubToken)\" https://api.github.com/repos/Locietta/xanmod-kernel-WSL2/tags?per_page=60 | ConvertFrom-Json).name | Select-String 'lts' -NotMatch)[0]",
-            "$LATEST"
+            "$tags = git ls-remote --tags --refs --sort=-version:refname $json.homepage",
+            "if ($LASTEXITCODE) { throw \"Failed to list XanMod tags\" }",
+            "$tags -join \"`n\""
         ],
-        "regex": "(?<main>[\\d.]+)-locietta-WSL2-xanmod(?<xanmod>[\\d.]+)",
+        "regex": "(?m)\\trefs/tags/(?<main>\\d+(?:\\.\\d+)+)-locietta-WSL2-xanmod(?<xanmod>\\d+\\.[1-9]\\d*)$",
         "replace": "${1}-${2}"
     },
     "autoupdate": {
