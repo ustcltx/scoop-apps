@@ -104,11 +104,11 @@ scoop bucket add apps https://github.com/kkzzhizhou/scoop-apps
 - NyaMisty/scoop_bucket_misty
 - WinApps-share/WinApps-bucket
 - Scoopforge/Extras-Plus
+- noql-net/scoop
 - Small-Ku/turbo-bucket
 - kengwang/scoop-ctftools-bucket
 - brian6932/dank-scoop
 - ygguorun/scoop-bucket
-- noql-net/scoop
 - ocodo/wezterm-alt-windows-icon-builds
 - Velgus/Scoop-Portapps
 - aliesbelik/poldi
