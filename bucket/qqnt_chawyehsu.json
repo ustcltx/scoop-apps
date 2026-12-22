@@ -1,0 +1,44 @@
+{
+    "homepage": "https://im.qq.com/pcqq/index.shtml",
+    "description": "An instant messaging software service developed by Tencent",
+    "license": "Freeware",
+    "version": "9.9.37.261103",
+    "architecture": {
+        "64bit": {
+            "url": "https://dorado-api.chawyehsu.deno.net/qqnt?version=9.9.37.261103&arch=x64&dl#/qqnt_x64.7z",
+            "hash": "5cd7c13e36b391f88b2ad272fa870d74f476135b64244844ec0ad7ac7b411b48"
+        },
+        "32bit": {
+            "url": "https://dorado-api.chawyehsu.deno.net/qqnt?version=9.9.37.261103&arch=x86&dl#/qqnt_x86.7z",
+            "hash": "7313318a45602e21bd293ee49d4780af55f400ad31c7b76a7f8a6d4b0eb37a4f"
+        },
+        "arm64": {
+            "url": "https://dorado-api.chawyehsu.deno.net/qqnt?version=9.9.37.261103&arch=arm64&dl#/qqnt_arm64.7z",
+            "hash": "7c9c5864e85b49c1626635529d2094048a130fe3e6973365fcbe6ccfc28d47c1"
+        }
+    },
+    "extract_dir": "Files",
+    "shortcuts": [
+        [
+            "QQ.exe",
+            "QQ"
+        ]
+    ],
+    "checkver": {
+        "url": "https://dorado-api.chawyehsu.deno.net/qqnt",
+        "jsonpath": "$.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://dorado-api.chawyehsu.deno.net/qqnt?version=$version&arch=x64&dl#/qqnt_x64.7z"
+            },
+            "32bit": {
+                "url": "https://dorado-api.chawyehsu.deno.net/qqnt?version=$version&arch=x86&dl#/qqnt_x86.7z"
+            },
+            "arm64": {
+                "url": "https://dorado-api.chawyehsu.deno.net/qqnt?version=$version&arch=arm64&dl#/qqnt_arm64.7z"
+            }
+        }
+    }
+}

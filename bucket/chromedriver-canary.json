@@ -1,17 +1,17 @@
 {
-    "version": "162.0.8230.0",
+    "version": "162.0.8232.0",
     "description": "An open source tool for automated testing of webapps across many browsers",
     "homepage": "https://chromedriver.chromium.org/",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://edgedl.me.gvt1.com/edgedl/chrome/chrome-for-testing/162.0.8230.0/win64/chromedriver-win64.zip",
-            "hash": "dbe5a9af4f11cf0a05fa4b9168feb6ce9687a528a4553f89c63be9bcf204b4b1",
+            "url": "https://edgedl.me.gvt1.com/edgedl/chrome/chrome-for-testing/162.0.8232.0/win64/chromedriver-win64.zip",
+            "hash": "a0629557f83d8ec7cbfa85ed028f9bff26d512c5cf9a6cb16c42a299aff731a6",
             "extract_dir": "chromedriver-win64"
         },
         "32bit": {
-            "url": "https://edgedl.me.gvt1.com/edgedl/chrome/chrome-for-testing/162.0.8230.0/win32/chromedriver-win32.zip",
-            "hash": "78b4c0bea1fe37af9e3f300c28b28e0586c1e04f1e32322012ce57330eeb8a14",
+            "url": "https://edgedl.me.gvt1.com/edgedl/chrome/chrome-for-testing/162.0.8232.0/win32/chromedriver-win32.zip",
+            "hash": "e34b18636878fd1b38e24780c1b94fb41eadebec7c3f45a0c2d445489e2039ad",
             "extract_dir": "chromedriver-win32"
         }
     },
