@@ -1,16 +1,16 @@
 {
-    "version": "0.11.5",
+    "version": "0.11.8",
     "description": "JavaScript runtime, package manager, and task runner",
     "homepage": "https://nubjs.com/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nubjs/nub/releases/download/v0.11.5/nub-win32-x64.zip",
-            "hash": "95ea760dc3e9e8005291c288fc4aebd1fcdc0c9efee33636f02bc25b23ee320a"
+            "url": "https://github.com/nubjs/nub/releases/download/v0.11.8/nub-win32-x64.zip",
+            "hash": "cf538afa2c14fa8a361cdc550a45e086e83dcb2b51ef3a2ee50d6b970253adbf"
         },
         "arm64": {
-            "url": "https://github.com/nubjs/nub/releases/download/v0.11.5/nub-win32-arm64.zip",
-            "hash": "b52024abeab1fc5350cfc90ed1b049483b9bc92e2625cac29513bf42f20da183"
+            "url": "https://github.com/nubjs/nub/releases/download/v0.11.8/nub-win32-arm64.zip",
+            "hash": "35f4b81142c62bffb56a7b711f3a0e36cc39ba486d0e7e18d46057572558857e"
         }
     },
     "extract_dir": "bin",

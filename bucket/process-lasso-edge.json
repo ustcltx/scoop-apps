@@ -1,16 +1,16 @@
 {
 	"homepage": "https://bitsum.com/",
 	"description": "Real-Time CPU Optimization and Automation",
-	"version": "19.3.0.35-beta+rel.21.12.2026.1741",
+	"version": "19.3.0.41-beta+rel.23.12.2026.1436",
 	"license": "Freemium",
 	"architecture": {
 		"64bit": {
 			"url": "https://dl.bitsum.com/files/beta/processlassosetup64.exe#/dl.7z",
-			"hash": "49d2d23964cc23bef9805b8bdccc85b483a12f42babdc82ea6c3cdd0b0c2658f"
+			"hash": "4a8140a2afc1c5c9ef10ba782626f8af55d199754a5c6ba193519a584a0d3d88"
 		},
 		"32bit": {
 			"url": "https://dl.bitsum.com/files/beta/processlassosetup32.exe#/dl.7z",
-			"hash": "78a9d3d4033581e7495c211bb01ab67f215e276dfc632e01b4a00b92ff55d4c1"
+			"hash": "1abca69ecd41f89fcac2088e8bc3b8e756ad78ae3b0dfa85264384eaf7bbcf52"
 		}
 	},
 	"extract_to": "Process Lasso",
