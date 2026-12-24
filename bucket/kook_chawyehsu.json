@@ -1,0 +1,30 @@
+{
+    "version": "0.114.3.0",
+    "description": "KOOK, formerly KaiHeiLa, is a voice communication tool that is known as the Chinese Discord",
+    "homepage": "https://www.kookapp.cn/",
+    "license": "Proprietary",
+    "url": "https://dl.kookapp.cn/assets/release/html_pc/kook_3484/Kook_PC_Setup_v0.114.3.0_b2ZmaWNpYWwuc2l0ZS4uLi5wYw==.exe#/dl.7z",
+    "hash": "9f028c32dd0a7b9cced381c475928c413bd336fcdab5919b9786c1bd4349677e",
+    "installer": {
+        "script": [
+            "Expand-7zipArchive -Path \"$dir\\`$1\\SquirrelTemp\\app.7z\" -Destination \"$dir\" -Removal",
+            "Expand-7zipArchive -Path \"$dir\\KOOK-*-full.nupkg\" -ExtractDir \"lib\\net45\" -Removal",
+            "@('$PLUGINSDIR', '$1') | ForEach-Object {",
+            "    Remove-Item \"$dir\\$_\" -Recurse -Force",
+            "}"
+        ]
+    },
+    "shortcuts": [
+        [
+            "KOOK.exe",
+            "KOOK"
+        ]
+    ],
+    "checkver": {
+        "url": "https://www.kookapp.cn/api/v2/updates/latest-version?platform=windows",
+        "regex": "https://(?<path>.*?)/Kook_PC_Setup_v([\\d.]+)_(?<base64>.*?).exe"
+    },
+    "autoupdate": {
+        "url": "https://$matchPath/Kook_PC_Setup_v$version_$matchBase64.exe#/dl.7z"
+    }
+}

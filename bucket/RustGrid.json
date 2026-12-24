@@ -1,16 +1,16 @@
 {
-    "version": "0.1.27",
+    "version": "0.1.29",
     "description": "Native database GUI. Built in Rust. No WebView",
     "homepage": "https://github.com/yisier/rustgrid",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yisier/rustgrid/releases/download/v0.1.27/RustGrid-0.1.27-windows-x64.zip",
-            "hash": "f29df21f5fc573897c7e6ae2a1af06b60aaecd264667265d45107257fa7ff38f"
+            "url": "https://github.com/yisier/rustgrid/releases/download/v0.1.29/RustGrid-0.1.29-windows-x64.zip",
+            "hash": "1562c0328fdd8d8eefa1565ab6acdb96ea33251b6de8a897cefb74b3891ce0f3"
         },
         "arm64": {
-            "url": "https://github.com/yisier/rustgrid/releases/download/v0.1.27/RustGrid-0.1.27-windows-arm64.zip",
-            "hash": "457d00ac5c9b2af88c5bd436ac7c7ccb2d4448e13dd2e47632fad68bb459dead"
+            "url": "https://github.com/yisier/rustgrid/releases/download/v0.1.29/RustGrid-0.1.29-windows-arm64.zip",
+            "hash": "f1843844c79b91b86be97833f47c1640d1c0a1846fc8b0abcddf6efe4dd8d335"
         }
     },
     "bin": "RustGrid.exe",

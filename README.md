@@ -111,9 +111,9 @@ scoop bucket add apps https://github.com/kkzzhizhou/scoop-apps
 - ygguorun/scoop-bucket
 - ocodo/wezterm-alt-windows-icon-builds
 - Velgus/Scoop-Portapps
-- aliesbelik/poldi
 - batkiz/backit
 - asimov-platform/scoop-bucket
+- aliesbelik/poldi
 - Darkatse/Scoop-Darkatse
 - mo-san/scoop-bucket
 - SayCV/scoop-cvp
@@ -157,8 +157,8 @@ scoop bucket add apps https://github.com/kkzzhizhou/scoop-apps
 - windedge/ladle-bucket
 - ShuguangSun/sgs-scoop-bucket
 - Locietta/sniffer
-- plutotree/scoop-bucket
 - wanstarge/scoopx
+- plutotree/scoop-bucket
 - younger-1/scoop-it
 - The-Simples/scoop-minecraft
 - jcwillox/scoop-python

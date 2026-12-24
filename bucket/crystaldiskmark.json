@@ -1,17 +1,12 @@
 {
-    "version": "9.0.3",
-    "description": "Disk benchmark",
-    "homepage": "https://crystalmark.info/en/",
-    "license": "BSD-3-Clause",
-    "url": "https://downloads.sourceforge.net/projects/crystaldiskmark/9.0.3/CrystalDiskMark9_0_3.zip",
-    "hash": "sha1:11d0e20ede20029af2c6a42de70b80be48186dc5",
-    "pre_install": [
-        "'64', '32', 'A64' | ForEach-Object {",
-        "    if (!(Test-Path \"$persist_dir\\DiskMark$_.ini\")) { New-Item \"$dir\\DiskMark$_.ini\" | Out-Null }",
-        "}"
-    ],
+    "version": "9.0.4",
+    "description": "Sequential and random read/write benchmarks for drives",
+    "homepage": "https://crystalmark.info/en/software/crystaldiskmark/",
+    "license": "MIT",
     "architecture": {
         "64bit": {
+            "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.4/CrystalDiskMark9_0_4.zip",
+            "hash": "sha1:b73b37caa780b660dc19ed7e9e39c0bc2c29a2bc",
             "bin": [
                 [
                     "DiskMark64.exe",
@@ -26,6 +21,8 @@
             ]
         },
         "32bit": {
+            "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.4/CrystalDiskMark9_0_4.zip",
+            "hash": "sha1:b73b37caa780b660dc19ed7e9e39c0bc2c29a2bc",
             "bin": [
                 [
                     "DiskMark32.exe",
@@ -40,6 +37,8 @@
             ]
         },
         "arm64": {
+            "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.4/CrystalDiskMark9_0_4.zip",
+            "hash": "sha1:b73b37caa780b660dc19ed7e9e39c0bc2c29a2bc",
             "bin": [
                 [
                     "DiskMarkA64.exe",
@@ -54,16 +53,31 @@
             ]
         }
     },
+    "pre_install": [
+        "'64', '32', 'A64' | ForEach-Object {",
+        "    if (!(Test-Path \"$persist_dir\\DiskMark$_.ini\")) { New-Item \"$dir\\DiskMark$_.ini\" | Out-Null }",
+        "}"
+    ],
     "persist": [
         "DiskMark32.ini",
         "DiskMark64.ini",
         "DiskMarkA64.ini"
     ],
     "checkver": {
-        "url": "https://sourceforge.net/projects/crystaldiskmark/files/",
-        "regex": "href=\"/projects/crystaldiskmark/files/latest/download\" title=\"/([\\w.]+)"
+        "sourceforge": "crystaldiskmark",
+        "regex": "([0-9]+\\.[0-9]+\\.[0-9]+)/CrystalDiskMark[0-9]+_[0-9]+_[0-9]+\\.zip"
     },
     "autoupdate": {
-        "url": "https://downloads.sourceforge.net/projects/crystaldiskmark/$version/CrystalDiskMark$underscoreVersion.zip"
+        "architecture": {
+            "64bit": {
+                "url": "https://sourceforge.net/projects/crystaldiskmark/files/$version/CrystalDiskMark$underscoreVersion.zip"
+            },
+            "32bit": {
+                "url": "https://sourceforge.net/projects/crystaldiskmark/files/$version/CrystalDiskMark$underscoreVersion.zip"
+            },
+            "arm64": {
+                "url": "https://sourceforge.net/projects/crystaldiskmark/files/$version/CrystalDiskMark$underscoreVersion.zip"
+            }
+        }
     }
 }
