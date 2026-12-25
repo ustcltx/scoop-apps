@@ -1279,7 +1279,7 @@ biliup.json,Scoopforge/Extras-CN
 adrive_Scoopforge.json,Scoopforge/Extras-CN
 tencent-meeting.json,Scoopforge/Extras-CN
 msys2-cn_Scoopforge.json,Scoopforge/Extras-CN
-neteasemusic_Scoopforge.json,Scoopforge/Extras-CN
+neteasemusic.json,Scoopforge/Extras-CN
 revoke-msg-patcher.json,Scoopforge/Extras-CN
 wechat-video-downloader.json,Scoopforge/Extras-CN
 douyin.json,Scoopforge/Extras-CN
@@ -6144,7 +6144,7 @@ PuttyTray.json,dodorz/scoop
 Getmail.json,dodorz/scoop
 HashTab.json,dodorz/scoop
 GitNote.json,dodorz/scoop
-TailRemote_dodorz.json,dodorz/scoop
+TailRemote.json,dodorz/scoop
 OxideTerm.json,dodorz/scoop
 CoolPDFReader.json,dodorz/scoop
 DumpTrash.json,dodorz/scoop
@@ -6421,7 +6421,7 @@ CompareAdvance.json,dodorz/scoop
 ChatGLM.json,dodorz/scoop
 imgdiff.json,dodorz/scoop
 PDFShaperFree.json,dodorz/scoop
-FastCopy.json,dodorz/scoop
+FastCopy_dodorz.json,dodorz/scoop
 jsdb.json,dodorz/scoop
 XnViewClassic-Full.json,dodorz/scoop
 SocksCap64.json,dodorz/scoop
@@ -7243,7 +7243,7 @@ snapshot-cn.json,xrgzs/sdoog
 breeze-shell-nightly.json,xrgzs/sdoog
 vc-ltl.json,xrgzs/sdoog
 bitcomet.json,xrgzs/sdoog
-boxplayer_xrgzs.json,xrgzs/sdoog
+boxplayer.json,xrgzs/sdoog
 smartdns-rs.json,xrgzs/sdoog
 bandicam_xrgzs.json,xrgzs/sdoog
 fluentcleaner.json,xrgzs/sdoog
@@ -7254,7 +7254,7 @@ ericgamelauncher.json,xrgzs/sdoog
 sf-mono.json,xrgzs/sdoog
 syncclipboard.json,xrgzs/sdoog
 easytier-gui_xrgzs.json,xrgzs/sdoog
-chrome.json,xrgzs/sdoog
+chrome_xrgzs.json,xrgzs/sdoog
 wsl-ubuntu1804.json,xrgzs/sdoog
 010editor-cn.json,xrgzs/sdoog
 cloudreve.json,xrgzs/sdoog
@@ -7414,7 +7414,7 @@ flycast_borger.json,borger/scoop-emulators
 scummvm_borger.json,borger/scoop-emulators
 eden_borger.json,borger/scoop-emulators
 mesen-s_borger.json,borger/scoop-emulators
-mgba-dev.json,borger/scoop-emulators
+mgba-dev_borger.json,borger/scoop-emulators
 mednafen_borger.json,borger/scoop-emulators
 bsnes-hd-beta_borger.json,borger/scoop-emulators
 zakantine.json,borger/scoop-emulators
@@ -7486,7 +7486,7 @@ vscan_ViCrack.json,ViCrack/scoop-bucket
 yakit_ViCrack.json,ViCrack/scoop-bucket
 rogue_mysql_server.json,ViCrack/scoop-bucket
 kscan_ViCrack.json,ViCrack/scoop-bucket
-ddns-go.json,ViCrack/scoop-bucket
+ddns-go_ViCrack.json,ViCrack/scoop-bucket
 termix.json,ViCrack/scoop-bucket
 niubash.json,ViCrack/scoop-bucket
 crawlergo_ViCrack.json,ViCrack/scoop-bucket
@@ -8148,7 +8148,7 @@ geckodriver_wangzq.json,wangzq/scoop-bucket
 CrmSolutionPackager.json,wangzq/scoop-bucket
 bootice.json,wangzq/scoop-bucket
 lua547.json,wangzq/scoop-bucket
-crush.json,charmbracelet/scoop-bucket
+crush_charmbracelet.json,charmbracelet/scoop-bucket
 charm-gum_charmbracelet.json,charmbracelet/scoop-bucket
 wishlist.json,charmbracelet/scoop-bucket
 charmtone.json,charmbracelet/scoop-bucket
@@ -8296,6 +8296,7 @@ opentrace_hu3rror.json,hu3rror/scoop-muggle
 goclashz.json,hu3rror/scoop-muggle
 blacksreen-bat.json,hu3rror/scoop-muggle
 anx-reader.json,hu3rror/scoop-muggle
+lody.json,hu3rror/scoop-muggle
 emby_carnival.json,hu3rror/scoop-muggle
 auto-unlocker.json,hu3rror/scoop-muggle
 neovim_hu3rror.json,hu3rror/scoop-muggle
@@ -8695,7 +8696,6 @@ clash-party-portable.json,DoveBoy/Apps
 microsoft-activation-scripts.json,DoveBoy/Apps
 flclash-portable.json,DoveBoy/Apps
 rickrack.json,DoveBoy/Apps
-crystaldiskinfo-aoi-edition.json,DoveBoy/Apps
 webtorrent.json,DoveBoy/Apps
 remove-ms-edge.json,DoveBoy/Apps
 opentrace_DoveBoy.json,DoveBoy/Apps
@@ -8900,7 +8900,7 @@ sumatrapdfplus.json,DoveBoy/Apps
 joinersplitter.json,DoveBoy/Apps
 bililive-tools-portable.json,DoveBoy/Apps
 hongguo-desktop-it00021hot.json,DoveBoy/Apps
-anyportal_DoveBoy.json,DoveBoy/Apps
+anyportal.json,DoveBoy/Apps
 shadowsocks-v2ray-plugin.json,DoveBoy/Apps
 hwinfo.json,DoveBoy/Apps
 vcredist-aio_DoveBoy.json,DoveBoy/Apps
@@ -8955,7 +8955,7 @@ pixivutil2.json,DoveBoy/Apps
 winscript-portable.json,DoveBoy/Apps
 waifu2x-converter-cpp_DoveBoy.json,DoveBoy/Apps
 umi-ocr-paddle_DoveBoy.json,DoveBoy/Apps
-neteaseuu_DoveBoy.json,DoveBoy/Apps
+neteaseuu.json,DoveBoy/Apps
 ytsage.json,DoveBoy/Apps
 p1soda.json,DoveBoy/Apps
 yunx-desktop.json,DoveBoy/Apps
@@ -9094,7 +9094,7 @@ nextai-translator.json,DoveBoy/Apps
 reqable_DoveBoy.json,DoveBoy/Apps
 ocs-desktop.json,DoveBoy/Apps
 tubatools-portable.json,DoveBoy/Apps
-crystaldiskinfo-shizuku-edition.json,DoveBoy/Apps
+crystaldiskinfo-shizuku-edition_DoveBoy.json,DoveBoy/Apps
 chfs-tab-completion.json,DoveBoy/Apps
 qplayer-portable.json,DoveBoy/Apps
 handbrake-cli_DoveBoy.json,DoveBoy/Apps
@@ -9132,7 +9132,7 @@ vim_DoveBoy.json,DoveBoy/Apps
 keymap.json,DoveBoy/Apps
 openspeedy.json,DoveBoy/Apps
 marcomovie.json,DoveBoy/Apps
-wechat.json,DoveBoy/Apps
+wechat_DoveBoy.json,DoveBoy/Apps
 dua_DoveBoy.json,DoveBoy/Apps
 tcping_DoveBoy.json,DoveBoy/Apps
 so-novel.json,DoveBoy/Apps
@@ -10293,7 +10293,7 @@ dnSpyEx.json,NyaMisty/scoop_bucket_misty
 carnac-misty.json,NyaMisty/scoop_bucket_misty
 metasploit-framework.json,NyaMisty/scoop_bucket_misty
 debugviewpp.json,NyaMisty/scoop_bucket_misty
-notepad--.json,WinApps-share/WinApps-bucket
+notepad--_WinApps-share.json,WinApps-share/WinApps-bucket
 wiztree.json,WinApps-share/WinApps-bucket
 everything.json,WinApps-share/WinApps-bucket
 neatdm.json,WinApps-share/WinApps-bucket
@@ -10302,6 +10302,7 @@ photocraft_WinApps-share.json,WinApps-share/WinApps-bucket
 ecopaste_WinApps-share.json,WinApps-share/WinApps-bucket
 picview.json,WinApps-share/WinApps-bucket
 ventoy_WinApps-share.json,WinApps-share/WinApps-bucket
+ultimate-vocal-remover-np.json,WinApps-share/WinApps-bucket
 firefox.json,WinApps-share/WinApps-bucket
 hibituninstaller-np.json,WinApps-share/WinApps-bucket
 clash.net_WinApps-share.json,WinApps-share/WinApps-bucket
@@ -10313,7 +10314,7 @@ wsm.json,WinApps-share/WinApps-bucket
 obs.json,WinApps-share/WinApps-bucket
 bongocat_WinApps-share.json,WinApps-share/WinApps-bucket
 qbittorrent-enhanced_WinApps-share.json,WinApps-share/WinApps-bucket
-crystaldiskmark.json,WinApps-share/WinApps-bucket
+crystaldiskmark_WinApps-share.json,WinApps-share/WinApps-bucket
 bili.copilot_WinApps-share.json,WinApps-share/WinApps-bucket
 macast.json,WinApps-share/WinApps-bucket
 picgo_WinApps-share.json,WinApps-share/WinApps-bucket
@@ -10321,7 +10322,7 @@ hddog.json,WinApps-share/WinApps-bucket
 weasel_WinApps-share.json,WinApps-share/WinApps-bucket
 winscp_WinApps-share.json,WinApps-share/WinApps-bucket
 rustdesk_WinApps-share.json,WinApps-share/WinApps-bucket
-edge.json,WinApps-share/WinApps-bucket
+edge_WinApps-share.json,WinApps-share/WinApps-bucket
 itunes.json,WinApps-share/WinApps-bucket
 rayburst_WinApps-share.json,WinApps-share/WinApps-bucket
 link-shell-extension.json,WinApps-share/WinApps-bucket
@@ -10356,7 +10357,7 @@ ab-download-manager-np.json,WinApps-share/WinApps-bucket
 trollrestore.json,WinApps-share/WinApps-bucket
 openscreen.json,WinApps-share/WinApps-bucket
 softcnkiller.json,WinApps-share/WinApps-bucket
-capcut_WinApps-share.json,WinApps-share/WinApps-bucket
+capcut.json,WinApps-share/WinApps-bucket
 res-downloader_WinApps-share.json,WinApps-share/WinApps-bucket
 7zip_WinApps-share.json,WinApps-share/WinApps-bucket
 everything-np.json,WinApps-share/WinApps-bucket
@@ -10426,7 +10427,6 @@ dotnet-framework.json,WinApps-share/WinApps-bucket
 nextai-translator_WinApps-share.json,WinApps-share/WinApps-bucket
 reqable_WinApps-share.json,WinApps-share/WinApps-bucket
 office-tool-plus.json,WinApps-share/WinApps-bucket
-todesk-lite.json,WinApps-share/WinApps-bucket
 autodarkmode_WinApps-share.json,WinApps-share/WinApps-bucket
 bypass_WinApps-share.json,WinApps-share/WinApps-bucket
 rufus_WinApps-share.json,WinApps-share/WinApps-bucket
@@ -10447,7 +10447,6 @@ brave.json,WinApps-share/WinApps-bucket
 mole_WinApps-share.json,WinApps-share/WinApps-bucket
 clean-my-wechat.json,WinApps-share/WinApps-bucket
 rubick_WinApps-share.json,WinApps-share/WinApps-bucket
-todesk_WinApps-share.json,WinApps-share/WinApps-bucket
 vscode_WinApps-share.json,WinApps-share/WinApps-bucket
 whynot-win11.json,WinApps-share/WinApps-bucket
 brave-np.json,WinApps-share/WinApps-bucket
@@ -10493,12 +10492,15 @@ jianying.json,WinApps-share/WinApps-bucket
 fluxdown-np.json,WinApps-share/WinApps-bucket
 pot-desktop_WinApps-share.json,WinApps-share/WinApps-bucket
 gopeed-np.json,WinApps-share/WinApps-bucket
+ultimate-vocal-remover-amd-np.json,WinApps-share/WinApps-bucket
 keyviz_WinApps-share.json,WinApps-share/WinApps-bucket
 vmware.json,WinApps-share/WinApps-bucket
 airpods-desktop.json,WinApps-share/WinApps-bucket
 autohotkey_WinApps-share.json,WinApps-share/WinApps-bucket
 snipaste_WinApps-share.json,WinApps-share/WinApps-bucket
 gui-for-singbox_WinApps-share.json,WinApps-share/WinApps-bucket
+ultimate-vocal-remover-directml-np.json,WinApps-share/WinApps-bucket
+ultimate-vocal-remover-rtx50-np.json,WinApps-share/WinApps-bucket
 clash-verge-rev-np.json,WinApps-share/WinApps-bucket
 everything-toolbar_WinApps-share.json,WinApps-share/WinApps-bucket
 bcuninstaller-np.json,WinApps-share/WinApps-bucket
@@ -10532,7 +10534,6 @@ hermes-one.json,Scoopforge/Extras-Plus
 zlibrary.json,Scoopforge/Extras-Plus
 notegen_Scoopforge.json,Scoopforge/Extras-Plus
 wake.json,Scoopforge/Extras-Plus
-watchflank.json,Scoopforge/Extras-Plus
 geosketch.json,Scoopforge/Extras-Plus
 doxygen-gui.json,Scoopforge/Extras-Plus
 iloader_Scoopforge.json,Scoopforge/Extras-Plus
@@ -11323,7 +11324,7 @@ eta.json,batkiz/backit
 arnis.json,batkiz/backit
 coreutils-rs.json,batkiz/backit
 hck.json,batkiz/backit
-darkline.json,batkiz/backit
+darkline_batkiz.json,batkiz/backit
 imgcat_batkiz.json,batkiz/backit
 pbgopy.json,batkiz/backit
 deepseek-harness_batkiz.json,batkiz/backit
@@ -12411,7 +12412,7 @@ shterm-alt.json,seumsc/scoop-seu
 npcap_seumsc.json,seumsc/scoop-seu
 mpc-video-renderer.json,seumsc/scoop-seu
 cbmc.json,seumsc/scoop-seu
-kook.json,seumsc/scoop-seu
+kook_seumsc.json,seumsc/scoop-seu
 jxl-winthumb_seumsc.json,seumsc/scoop-seu
 kindle-previewer.json,seumsc/scoop-seu
 tex-fmt.json,seumsc/scoop-seu
@@ -13176,7 +13177,7 @@ qoder_LaelLuo.json,LaelLuo/scoop
 multica.json,LaelLuo/scoop
 lm-studio.json,LaelLuo/scoop
 cherry-studio_LaelLuo.json,LaelLuo/scoop
-wechatdevtools_LaelLuo.json,LaelLuo/scoop
+wechatdevtools.json,LaelLuo/scoop
 figma_LaelLuo.json,LaelLuo/scoop
 t3-code.json,LaelLuo/scoop
 codex-local.json,LaelLuo/scoop
@@ -13195,7 +13196,7 @@ wechat_LaelLuo.json,LaelLuo/scoop
 codex-rust.json,LaelLuo/scoop
 qoderwork.json,LaelLuo/scoop
 claude.json,LaelLuo/scoop
-alma_LaelLuo.json,LaelLuo/scoop
+alma.json,LaelLuo/scoop
 code-nexus.json,LaelLuo/scoop
 codex-flow.json,LaelLuo/scoop
 emdash.json,LaelLuo/scoop
@@ -15176,7 +15177,7 @@ prowlarr.json,Myraxion/Rojem-Scoop
 mailx.json,Myraxion/Rojem-Scoop
 rime-wanxiang-update-ps1.json,Myraxion/Rojem-Scoop
 strata.json,Myraxion/Rojem-Scoop
-ffmpeg-shared-yt-dlp-nightly_Myraxion.json,Myraxion/Rojem-Scoop
+ffmpeg-shared-yt-dlp-nightly.json,Myraxion/Rojem-Scoop
 exhyperv.json,Myraxion/Rojem-Scoop
 cbconvert.json,Myraxion/Rojem-Scoop
 rime-wanxiang-update-py.json,Myraxion/Rojem-Scoop
@@ -16786,6 +16787,7 @@ vibex.json,windedge/ladle-bucket
 mindolph.json,windedge/ladle-bucket
 oriel.json,windedge/ladle-bucket
 yesman.json,windedge/ladle-bucket
+tangentry.json,windedge/ladle-bucket
 ganttproject_windedge.json,windedge/ladle-bucket
 lightning.json,windedge/ladle-bucket
 askimo-desktop.json,windedge/ladle-bucket
@@ -16847,6 +16849,7 @@ llama-cpp-ipex-llm-npu.json,windedge/ladle-bucket
 dgopher.json,windedge/ladle-bucket
 kova-file-manager.json,windedge/ladle-bucket
 kiyoshi.json,windedge/ladle-bucket
+plume.json,windedge/ladle-bucket
 scooper.json,windedge/ladle-bucket
 teampilot.json,windedge/ladle-bucket
 mdview_windedge.json,windedge/ladle-bucket
@@ -16909,6 +16912,7 @@ red_windedge.json,windedge/ladle-bucket
 omniget.json,windedge/ladle-bucket
 heptabase.json,windedge/ladle-bucket
 pichamber.json,windedge/ladle-bucket
+nimbra.json,windedge/ladle-bucket
 dalibre_windedge.json,windedge/ladle-bucket
 ochub.json,windedge/ladle-bucket
 rgitui_windedge.json,windedge/ladle-bucket
