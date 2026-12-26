@@ -1,12 +1,12 @@
 {
-    "version": "1.2.25",
+    "version": "1.2.27",
     "description": "Desktop worktree IDE that dispatches 25+ CLI coding agents, with tickets and SSH remotes.",
     "homepage": "https://emdash.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/generalaction/emdash/releases/download/v1.2.25/emdash-x64.exe#/dl.7z",
-            "hash": "7e6e1623aa1783166fe92f7bc3cfae119ae5deeb017684836769998f0c7a99a2",
+            "url": "https://github.com/generalaction/emdash/releases/download/v1.2.27/emdash-x64.exe#/dl.7z",
+            "hash": "f233fa3bfad8e4d223696d4283986991e5740820ca8ee676dcfde70273145b97",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\*.nsi\" -Recurse -ErrorAction SilentlyContinue"
