@@ -1,13 +1,13 @@
 {
-    "version": "5.0.9",
+    "version": "5.0.10-patch1",
     "homepage": "https://github.com/yairm210/UnCiv",
     "description": "Open source, mod-friendly Android + Desktop remake of Civ V, made with LibGDX",
     "license": "MPL-2.0",
     "suggest": {
         "Java Runtime Environment": "java/temurin-jre"
     },
-    "url": "https://github.com/yairm210/Unciv/releases/download/5.0.9/Unciv-Windows64.zip",
-    "hash": "02a495d2e0f4cd3fc2e8a1b06f30ff81cdbe62efa087d177e53ada2766909f65",
+    "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10-patch1/Unciv-Windows64.zip",
+    "hash": "44ee3b01c962f6582259f0166c25e5523438e59851b37c1e399b709005ad2230",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\GameSettings.json\")) {",
         "New-Item \"$dir\\GameSettings.json\" -Value '{resolution:1200x800,windowState:{width:1920,height:1080},isFreshlyCreated:true,multiplayer:{userId:},version:1}' | Out-Null",
