@@ -1,13 +1,13 @@
 {
-    "version": "0.5.9",
+    "version": "0.5.12",
     "description": "A plain editor for folders of Markdown files",
     "homepage": "https://bjarneo.github.io/quire/",
     "license": "MIT",
-    "extract_dir": "quire-0.5.9-windows-x86_64",
+    "extract_dir": "quire-0.5.12-windows-x86_64",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bjarneo/quire/releases/download/v0.5.9/quire-0.5.9-windows-x86_64.zip",
-            "hash": "ffe2b8eee92fc91ca45176caa52359583089957f11fefdbc92a8eb0362497483"
+            "url": "https://github.com/bjarneo/quire/releases/download/v0.5.12/quire-0.5.12-windows-x86_64.zip",
+            "hash": "9cef437d28e2ed89726dcb295f9dc903d2f5bc920d7a740a62812210a3967222"
         }
     },
     "bin": "quire.exe",

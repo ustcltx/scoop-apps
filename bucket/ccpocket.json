@@ -1,12 +1,12 @@
 {
-    "version": "1.247.0+429",
+    "version": "1.251.0+435",
     "description": "Mobile client for Codex and Claude, controlling coding agents from your phone through a WebSocket bridge.",
     "homepage": "https://github.com/K9i-0/sozoro",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/K9i-0/sozoro/releases/download/windows%2Fv1.247.0%2B429/CC-Pocket-windows-x64-v1.247.0.zip",
-            "hash": "604224a98f9d54e1d624bd607324211d7faccf247960f3fb464e2b77cb822ee0"
+            "url": "https://github.com/K9i-0/sozoro/releases/download/windows%2Fv1.251.0%2B435/CC-Pocket-windows-x64-v1.251.0.zip",
+            "hash": "5cd5a62f10eac31283eff74661f26750272749770bdb1568f73e8b2effac504d"
         }
     },
     "extract_dir": "CC-Pocket-windows-x64",
