@@ -778,7 +778,7 @@ llamafile_chawyehsu.json,chawyehsu/dorado
 bob-wallet.json,chawyehsu/dorado
 nuwen-mingw.json,chawyehsu/dorado
 cpu-z-arm.json,chawyehsu/dorado
-alma_chawyehsu.json,chawyehsu/dorado
+alma.json,chawyehsu/dorado
 qqnt.json,chawyehsu/dorado
 wix.json,chawyehsu/dorado
 moul.json,chawyehsu/dorado
@@ -5922,9 +5922,10 @@ Skills-Hub.json,dodorz/scoop
 imgcatr.json,dodorz/scoop
 BywaterBASIC.json,dodorz/scoop
 MindMaster-zh-cn.json,dodorz/scoop
+Smooth.json,dodorz/scoop
 MediaPreview-np.json,dodorz/scoop
 Umi-OCR1.json,dodorz/scoop
-Alma.json,dodorz/scoop
+Alma_dodorz.json,dodorz/scoop
 HtmlDocEdit_dodorz.json,dodorz/scoop
 MusicLake.json,dodorz/scoop
 abtop.json,dodorz/scoop
@@ -6121,6 +6122,7 @@ scoop-completion.json,dodorz/scoop
 AntiTwin.json,dodorz/scoop
 Nimbalyst.json,dodorz/scoop
 AdguardHome_dodorz.json,dodorz/scoop
+Opensky.json,dodorz/scoop
 YoudaoDict.json,dodorz/scoop
 OpenMD.json,dodorz/scoop
 PhotoCraft.json,dodorz/scoop
@@ -6174,7 +6176,6 @@ AlephNote.json,dodorz/scoop
 CJK-character-count.json,dodorz/scoop
 FireGesture.json,dodorz/scoop
 Notepad4_HD.json,dodorz/scoop
-nex.json,dodorz/scoop
 1by1.json,dodorz/scoop
 cgimls.json,dodorz/scoop
 QQMusic_dodorz.json,dodorz/scoop
@@ -6353,6 +6354,7 @@ Xpdf-tools-all.json,dodorz/scoop
 SoftMakerFreeOffice.json,dodorz/scoop
 HDCleaner.json,dodorz/scoop
 8uftp.json,dodorz/scoop
+Paperbat.json,dodorz/scoop
 ElevatedStartup.json,dodorz/scoop
 JaneReader.json,dodorz/scoop
 pan-light.json,dodorz/scoop
@@ -6465,7 +6467,7 @@ Iron.json,dodorz/scoop
 pTeX-NG.json,dodorz/scoop
 Baulk_dodorz.json,dodorz/scoop
 WildReplace.json,dodorz/scoop
-Nex_dodorz.json,dodorz/scoop
+Nex.json,dodorz/scoop
 SlimPDF.json,dodorz/scoop
 BookXNotePro.json,dodorz/scoop
 ModifyProfile.json,dodorz/scoop
@@ -7247,7 +7249,7 @@ snapshot-cn.json,xrgzs/sdoog
 breeze-shell-nightly.json,xrgzs/sdoog
 vc-ltl.json,xrgzs/sdoog
 bitcomet.json,xrgzs/sdoog
-boxplayer.json,xrgzs/sdoog
+boxplayer_xrgzs.json,xrgzs/sdoog
 smartdns-rs.json,xrgzs/sdoog
 bandicam_xrgzs.json,xrgzs/sdoog
 fluentcleaner.json,xrgzs/sdoog
@@ -7381,7 +7383,7 @@ steam-rom-manager_borger.json,borger/scoop-emulators
 azahar.json,borger/scoop-emulators
 eglantine_borger.json,borger/scoop-emulators
 cemu-dev_borger.json,borger/scoop-emulators
-rpcs3_borger.json,borger/scoop-emulators
+rpcs3.json,borger/scoop-emulators
 redream_borger.json,borger/scoop-emulators
 duckstation-preview_borger.json,borger/scoop-emulators
 retroarch-nightly_borger.json,borger/scoop-emulators
@@ -7389,7 +7391,7 @@ sameboy_borger.json,borger/scoop-emulators
 duckstation_borger.json,borger/scoop-emulators
 redream-dev_borger.json,borger/scoop-emulators
 ppsspp_borger.json,borger/scoop-emulators
-dolphin-dev.json,borger/scoop-emulators
+dolphin-dev_borger.json,borger/scoop-emulators
 mupen64plus.json,borger/scoop-emulators
 mgba_borger.json,borger/scoop-emulators
 bsnes-nightly.json,borger/scoop-emulators
@@ -7408,7 +7410,7 @@ snes9x_borger.json,borger/scoop-emulators
 dolphin_borger.json,borger/scoop-emulators
 cxbx-reloaded_borger.json,borger/scoop-emulators
 retroarch_borger.json,borger/scoop-emulators
-pcsx2-dev_borger.json,borger/scoop-emulators
+pcsx2-dev.json,borger/scoop-emulators
 xenia_borger.json,borger/scoop-emulators
 melonds_borger.json,borger/scoop-emulators
 xenia-canary_borger.json,borger/scoop-emulators
@@ -7418,11 +7420,11 @@ flycast_borger.json,borger/scoop-emulators
 scummvm_borger.json,borger/scoop-emulators
 eden_borger.json,borger/scoop-emulators
 mesen-s_borger.json,borger/scoop-emulators
-mgba-dev_borger.json,borger/scoop-emulators
+mgba-dev.json,borger/scoop-emulators
 mednafen_borger.json,borger/scoop-emulators
 bsnes-hd-beta_borger.json,borger/scoop-emulators
 zakantine.json,borger/scoop-emulators
-ppsspp-dev_borger.json,borger/scoop-emulators
+ppsspp-dev.json,borger/scoop-emulators
 xenia-edge_borger.json,borger/scoop-emulators
 ryujinx_borger.json,borger/scoop-emulators
 pwsh-x.json,kiennq/scoop-misc
@@ -7525,7 +7527,7 @@ bluelife-host-editor.json,ViCrack/scoop-bucket
 quasar_ViCrack.json,ViCrack/scoop-bucket
 wub_ViCrack.json,ViCrack/scoop-bucket
 webshell_generate_ViCrack.json,ViCrack/scoop-bucket
-screentogif_ViCrack.json,ViCrack/scoop-bucket
+screentogif.json,ViCrack/scoop-bucket
 katana_ViCrack.json,ViCrack/scoop-bucket
 chatlab.json,ViCrack/scoop-bucket
 godzilla_ekp.json,ViCrack/scoop-bucket
@@ -8496,6 +8498,7 @@ iobit-undelete_DoveBoy.json,DoveBoy/Apps
 bililive-tools-cli.json,DoveBoy/Apps
 123pan_DoveBoy.json,DoveBoy/Apps
 clash.meta-alpha.json,DoveBoy/Apps
+clashrs.json,DoveBoy/Apps
 snipaste-beta_DoveBoy.json,DoveBoy/Apps
 ama.json,DoveBoy/Apps
 ani.json,DoveBoy/Apps
@@ -8509,6 +8512,7 @@ kotatsu-dl.json,DoveBoy/Apps
 typoracracker-code.json,DoveBoy/Apps
 clash-verge-rev-portable.json,DoveBoy/Apps
 raptor-standalone.json,DoveBoy/Apps
+bililive-tools-portable.json,DoveBoy/Apps
 v2rayn-core.json,DoveBoy/Apps
 fideo-live-record.json,DoveBoy/Apps
 wechat-backup.json,DoveBoy/Apps
@@ -8551,6 +8555,7 @@ study-xxqg-sjkhsl.json,DoveBoy/Apps
 sniplite-portable.json,DoveBoy/Apps
 clashn-core.json,DoveBoy/Apps
 kcleaner_DoveBoy.json,DoveBoy/Apps
+bililive-tools.json,DoveBoy/Apps
 lama-cleaner.json,DoveBoy/Apps
 64gram-beta.json,DoveBoy/Apps
 youku.json,DoveBoy/Apps
@@ -8627,7 +8632,7 @@ cloc_DoveBoy.json,DoveBoy/Apps
 openssh_DoveBoy.json,DoveBoy/Apps
 desktop-ini-editor.json,DoveBoy/Apps
 piliplus-portable.json,DoveBoy/Apps
-mydouyin.json,DoveBoy/Apps
+mydouyin_DoveBoy.json,DoveBoy/Apps
 psreadline.json,DoveBoy/Apps
 deeplx.json,DoveBoy/Apps
 kando-portable.json,DoveBoy/Apps
@@ -8755,7 +8760,6 @@ powertoys.json,DoveBoy/Apps
 auto-unlocker_DoveBoy.json,DoveBoy/Apps
 dtv.json,DoveBoy/Apps
 neovim_DoveBoy.json,DoveBoy/Apps
-clashrs.json,DoveBoy/Apps
 croc_DoveBoy.json,DoveBoy/Apps
 fx_DoveBoy.json,DoveBoy/Apps
 coolapk-desktop-portable.json,DoveBoy/Apps
@@ -8894,6 +8898,7 @@ filee.json,DoveBoy/Apps
 drive-icon-manager.json,DoveBoy/Apps
 geekuninstaller_DoveBoy.json,DoveBoy/Apps
 sharex.json,DoveBoy/Apps
+meow.json,DoveBoy/Apps
 nvm-windows_DoveBoy.json,DoveBoy/Apps
 ntrace-core.json,DoveBoy/Apps
 hydrogen-music-portable.json,DoveBoy/Apps
@@ -8902,7 +8907,6 @@ scrcpy_DoveBoy.json,DoveBoy/Apps
 jarkviewer_DoveBoy.json,DoveBoy/Apps
 sumatrapdfplus.json,DoveBoy/Apps
 joinersplitter.json,DoveBoy/Apps
-bililive-tools-portable.json,DoveBoy/Apps
 hongguo-desktop-it00021hot.json,DoveBoy/Apps
 anyportal.json,DoveBoy/Apps
 shadowsocks-v2ray-plugin.json,DoveBoy/Apps
@@ -8989,6 +8993,7 @@ mpv.net.json,DoveBoy/Apps
 youtube-dl_DoveBoy.json,DoveBoy/Apps
 webcam-on-off.json,DoveBoy/Apps
 letrecovery.json,DoveBoy/Apps
+currentmusicx.json,DoveBoy/Apps
 mpv.json,DoveBoy/Apps
 nyaterm.json,DoveBoy/Apps
 telegram-downloader_DoveBoy.json,DoveBoy/Apps
@@ -9445,7 +9450,6 @@ quickbuds.json,DoveBoy/Apps
 folder-painter.json,DoveBoy/Apps
 one-api.json,DoveBoy/Apps
 anyburn.json,DoveBoy/Apps
-bililive-tools.json,DoveBoy/Apps
 pot-desktop_DoveBoy.json,DoveBoy/Apps
 audio-share-gui.json,DoveBoy/Apps
 biu-portable.json,DoveBoy/Apps
@@ -10346,7 +10350,7 @@ misakax.json,WinApps-share/WinApps-bucket
 deepseek-harness_WinApps-share.json,WinApps-share/WinApps-bucket
 honeyview-np.json,WinApps-share/WinApps-bucket
 bandizip-np.json,WinApps-share/WinApps-bucket
-cursor_WinApps-share.json,WinApps-share/WinApps-bucket
+cursor.json,WinApps-share/WinApps-bucket
 opencode-desktop.json,WinApps-share/WinApps-bucket
 compresso_WinApps-share.json,WinApps-share/WinApps-bucket
 picview-np.json,WinApps-share/WinApps-bucket
@@ -11309,6 +11313,7 @@ lunatic.json,batkiz/backit
 linkcode.json,batkiz/backit
 tinytex_batkiz.json,batkiz/backit
 dolt_batkiz.json,batkiz/backit
+akproxy.json,batkiz/backit
 bilisail.json,batkiz/backit
 datastation.json,batkiz/backit
 oi.json,batkiz/backit
@@ -12323,6 +12328,7 @@ piclist_TianXiaTech.json,TianXiaTech/scoop-txt
 whisper-cpp-cublas-1240.json,TianXiaTech/scoop-txt
 qqmusic_TianXiaTech.json,TianXiaTech/scoop-txt
 codexPlusPlus.json,TianXiaTech/scoop-txt
+weektodo.json,TianXiaTech/scoop-txt
 cc-switch.json,TianXiaTech/scoop-txt
 tolaria.json,TianXiaTech/scoop-txt
 youku.json,TianXiaTech/scoop-txt
@@ -12630,6 +12636,7 @@ ksp-ckan.json,babo4d/scoop-xrtools
 kharvox-argent.json,babo4d/scoop-xrtools
 xs-notify.json,babo4d/scoop-xrtools
 magicchatbox.json,babo4d/scoop-xrtools
+openhouse.json,babo4d/scoop-xrtools
 vrc-alcom.json,babo4d/scoop-xrtools
 cubepdf-utility.json,jfut/scoop-jfut
 irfanview.ja.json,jfut/scoop-jfut
@@ -12854,7 +12861,7 @@ keepass-plugin-KPSimpleBackup.json,cc713/ownscoop
 animeko_cc713.json,cc713/ownscoop
 FreeFileSync_cc713.json,cc713/ownscoop
 gopeed-pre.json,cc713/ownscoop
-MSIME.json,cc713/ownscoop
+MSIME_cc713.json,cc713/ownscoop
 qview.json,cc713/ownscoop
 BBDownNextGUI.json,cc713/ownscoop
 MusicFreeDesktop_cc713.json,cc713/ownscoop
@@ -13171,7 +13178,7 @@ gemini_LaelLuo.json,LaelLuo/scoop
 micyou.json,LaelLuo/scoop
 paseo_LaelLuo.json,LaelLuo/scoop
 qoder.json,LaelLuo/scoop
-multica_LaelLuo.json,LaelLuo/scoop
+multica.json,LaelLuo/scoop
 lm-studio.json,LaelLuo/scoop
 cherry-studio_LaelLuo.json,LaelLuo/scoop
 wechatdevtools.json,LaelLuo/scoop
@@ -13708,6 +13715,7 @@ fio-aoks.json,AntonOks/scoop-aoks
 pi-aoks.json,AntonOks/scoop-aoks
 diff-ext-aoks.json,AntonOks/scoop-aoks
 skopeo-aoks.json,AntonOks/scoop-aoks
+versitygw-aoks.json,AntonOks/scoop-aoks
 crapfixer-aoks.json,AntonOks/scoop-aoks
 betterleaks-aoks.json,AntonOks/scoop-aoks
 questdb-aoks.json,AntonOks/scoop-aoks
@@ -15391,7 +15399,7 @@ prowlarr.json,Myraxion/Rojem-Scoop
 mailx.json,Myraxion/Rojem-Scoop
 rime-wanxiang-update-ps1.json,Myraxion/Rojem-Scoop
 strata.json,Myraxion/Rojem-Scoop
-ffmpeg-shared-yt-dlp-nightly.json,Myraxion/Rojem-Scoop
+ffmpeg-shared-yt-dlp-nightly_Myraxion.json,Myraxion/Rojem-Scoop
 exhyperv.json,Myraxion/Rojem-Scoop
 cbconvert.json,Myraxion/Rojem-Scoop
 rime-wanxiang-update-py.json,Myraxion/Rojem-Scoop
@@ -15471,7 +15479,7 @@ knotlinkservice.json,Myraxion/Rojem-Scoop
 comicguispider.json,Myraxion/Rojem-Scoop
 wsw.json,Myraxion/Rojem-Scoop
 avplay.json,Myraxion/Rojem-Scoop
-netcatty.json,Myraxion/Rojem-Scoop
+netcatty_Myraxion.json,Myraxion/Rojem-Scoop
 ktoolbox.json,Myraxion/Rojem-Scoop
 token-monitor.json,Myraxion/Rojem-Scoop
 popdrop.json,Myraxion/Rojem-Scoop
