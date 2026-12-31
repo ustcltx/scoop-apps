@@ -1,10 +1,10 @@
 {
-    "version": "2.42.2",
+    "version": "2.43.1",
     "description": "CLI tool for saving a faithful copy of a complete web page in a single HTML file",
     "homepage": "https://github.com/gildas-lormeau/single-file-cli",
     "license": "AGPL-3.0-or-later",
-    "url": "https://github.com/gildas-lormeau/single-file-cli/releases/download/v2.42.2/single-file.exe",
-    "hash": "38dc7a43ee7c6bcaeca26c6ebeada8648f9c01ace8c76c1dd053dce80e206b01",
+    "url": "https://github.com/gildas-lormeau/single-file-cli/releases/download/v2.43.1/single-file.exe",
+    "hash": "1a49adcbe730bb9dde7a55096ca93004783183d8c9324553190bde5683d03179",
     "bin": "single-file.exe",
     "checkver": "github",
     "autoupdate": {
