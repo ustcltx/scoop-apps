@@ -1,10 +1,10 @@
 {
-    "version": "0.4-20261230-git-62e9a3a",
+    "version": "0.4-20270101-git-b3d6d12",
     "description": "Sega Model 3 Arcade Emulator",
     "homepage": "https://github.com/trzy/Supermodel",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/trzy/Supermodel/releases/download/v0.4-20261230-git-62e9a3a/supermodel-0.4-20261230-git-62e9a3a-windows.zip",
-    "hash": "1bf096bc46253a0eb4227e16799acef4d73cbe5b5176c197b7f3442e9608be8a",
+    "url": "https://github.com/trzy/Supermodel/releases/download/v0.4-20270101-git-b3d6d12/supermodel-0.4-20270101-git-b3d6d12-windows.zip",
+    "hash": "22ccd52f580576c0f7e82e6a2c3f21f181995ebd2e3f815a7852d2afcd11334e",
     "bin": [
         [
             "Launch-Supermodel.ps1",

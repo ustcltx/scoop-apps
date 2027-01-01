@@ -1,0 +1,41 @@
+{
+    "homepage": "https://github.com/JustArchiNET/ArchiSteamFarm",
+    "description": "Idling Steam cards from multiple accounts simultaneously.",
+    "version": "7.0.1.9",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/JustArchiNET/ArchiSteamFarm/releases/download/7.0.1.9/ASF-win-x64.zip",
+            "hash": "sha512:8e51331a8db2cd823ea185164c1f3e528cf48fbdd4f07b84a20e2183f83b4a398dc7f37345c8e982abfaab25e8e2b3136fbd4502a76346e8db4a395a5af4b565"
+        },
+        "arm64": {
+            "url": "https://github.com/JustArchiNET/ArchiSteamFarm/releases/download/7.0.1.9/ASF-win-arm64.zip",
+            "hash": "sha512:256779fd8459f535226c61a6a4449fcc6400f85f826a3effde11cb8fa74374938d735f6ffd1d29642a62823506e4c63cb7f61f69f0ce721ef20de011251cd366"
+        }
+    },
+    "shortcuts": [
+        [
+            "ArchiSteamFarm.exe",
+            "ArchiSteamFarm"
+        ]
+    ],
+    "persist": [
+        "config",
+        "plugins"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/JustArchiNET/ArchiSteamFarm/releases/download/$version/ASF-win-x64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/JustArchiNET/ArchiSteamFarm/releases/download/$version/ASF-win-arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA512SUMS",
+            "regex": "$sha512\\s+$basename"
+        }
+    }
+}

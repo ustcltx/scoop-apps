@@ -1,5 +1,5 @@
 {
-    "version": "20261230-131221-gcf5d3bd7cd",
+    "version": "20270101-131284-g8283f1cbc9",
     "description": "FFmpeg nightly build (shared) for yt-dlp.",
     "homepage": "https://github.com/yt-dlp/FFmpeg-Builds",
     "license": "MIT",
@@ -8,19 +8,19 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-30-23-38/ffmpeg-N-131221-gcf5d3bd7cd-win64-gpl-shared.zip",
-            "hash": "bb8ccd9e63627dd70405b682ee88451cc91540f10971949672d207fff67124f1",
-            "extract_dir": "ffmpeg-N-131221-gcf5d3bd7cd-win64-gpl-shared"
+            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2027-01-01-21-28/ffmpeg-N-131284-g8283f1cbc9-win64-gpl-shared.zip",
+            "hash": "1c1bea648dc482649afa7521cb88ea089d011f8f9a6ce882b63a8602e8ebe100",
+            "extract_dir": "ffmpeg-N-131284-g8283f1cbc9-win64-gpl-shared"
         },
         "32bit": {
-            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-30-23-38/ffmpeg-N-131221-gcf5d3bd7cd-win32-gpl-shared.zip",
-            "hash": "b02f5a4f59c793df7b6dd1590074426d5bad452aac46fd9de1272262f4ea3308",
-            "extract_dir": "ffmpeg-N-131221-gcf5d3bd7cd-win32-gpl-shared"
+            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2027-01-01-21-28/ffmpeg-N-131284-g8283f1cbc9-win32-gpl-shared.zip",
+            "hash": "ba3d3aebd5414131a4b4cd720ef626a2a9e38e21a1fbc2f61e9d7e53345268a8",
+            "extract_dir": "ffmpeg-N-131284-g8283f1cbc9-win32-gpl-shared"
         },
         "arm64": {
-            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-30-23-38/ffmpeg-N-131221-gcf5d3bd7cd-winarm64-gpl-shared.zip",
-            "hash": "f1e084a6c951abb92f310bc4841f27c72db54cd1372f7f0acaa87fc537049ce4",
-            "extract_dir": "ffmpeg-N-131221-gcf5d3bd7cd-winarm64-gpl-shared"
+            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2027-01-01-21-28/ffmpeg-N-131284-g8283f1cbc9-winarm64-gpl-shared.zip",
+            "hash": "3efab28e26d3307968e95a42f54604c328911b3e46dea5b3083dfb756879a42a",
+            "extract_dir": "ffmpeg-N-131284-g8283f1cbc9-winarm64-gpl-shared"
         }
     },
     "checkver": {
